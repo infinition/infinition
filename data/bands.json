@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T20:57:14.297Z",
+  "generated_at": "2026-12-11T22:01:46.361Z",
   "count": 112,
   "listed": 112,
   "bands": [
@@ -9,23 +9,23 @@
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/53/a7/7f/53a77fab-c54c-a57b-8130-248fc12d0c80/093624948995.jpg/600x600bb.jpg",
       "url": "https://music.apple.com/us/artist/linkin-park/148662?uo=4",
       "genre": "Alternative",
-      "checked_at": "2026-11-27T15:11:06.039Z"
+      "checked_at": "2026-12-11T22:01:46.361Z"
     },
     {
       "band": "Bring Me The Horizon",
-      "artist": "Bring Me The Horizon",
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/f6/cf/43/f6cf4309-16ea-6428-cbf6-c478342d1d8d/886448061694.jpg/600x600bb.jpg",
+      "artist": "Bring Me The Horizon & Sega Bodega",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c8/68/4d/c8684d87-2227-2066-9f84-609bf29d4c69/840471830351.png/600x600bb.jpg",
       "url": "https://music.apple.com/us/artist/bring-me-the-horizon/121043936?uo=4",
-      "genre": "Hard Rock",
-      "checked_at": "2026-11-27T15:11:06.039Z"
+      "genre": "Rock",
+      "checked_at": "2026-12-11T22:01:46.361Z"
     },
     {
       "band": "Fall Out Boy",
       "artist": "Fall Out Boy",
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/fd/1c/e4/fd1ce48d-52ab-5026-3646-c05ee305ecc6/075679549761.jpg/600x600bb.jpg",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ea/ff/60/eaff603f-d108-2815-3dce-db39b990635f/06UMGIM11830.rgb.jpg/600x600bb.jpg",
       "url": "https://music.apple.com/us/artist/fall-out-boy/28673423?uo=4",
       "genre": "Alternative",
-      "checked_at": "2026-11-27T15:11:06.039Z"
+      "checked_at": "2026-12-11T22:01:46.361Z"
     },
     {
       "band": "Papa Roach",
@@ -33,7 +33,7 @@
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0e/e6/fe/0ee6fe07-1a13-bd2d-aa4b-81229b9990ca/5026854385068.jpg/600x600bb.jpg",
       "url": "https://music.apple.com/us/artist/papa-roach/3445763?uo=4",
       "genre": "Rock",
-      "checked_at": "2026-11-27T15:11:06.039Z"
+      "checked_at": "2026-12-11T22:01:46.361Z"
     },
     {
       "band": "Shinedown",
@@ -41,15 +41,15 @@
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/9a/a7/fb/9aa7fb92-2fa3-dcac-3fa5-5841104821d9/mzi.vcbwmgud.jpg/600x600bb.jpg",
       "url": "https://music.apple.com/us/artist/shinedown/1883858?uo=4",
       "genre": "Hard Rock",
-      "checked_at": "2026-11-27T15:11:06.039Z"
+      "checked_at": "2026-12-11T22:01:46.361Z"
     },
     {
       "band": "Breaking Benjamin",
       "artist": "Breaking Benjamin",
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/21/98/eb/2198ebc5-d0e4-6fb7-47bc-baba445c38a1/00050087126407.rgb.jpg/600x600bb.jpg",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a2/da/b2/a2dab213-1f23-fa6c-3efb-cbdf1d2a30a0/4099964274172.jpg/600x600bb.jpg",
       "url": "https://music.apple.com/us/artist/breaking-benjamin/3299379?uo=4",
       "genre": "Hard Rock",
-      "checked_at": "2026-11-27T15:11:06.039Z"
+      "checked_at": "2026-12-11T22:01:46.361Z"
     },
     {
       "band": "Three Days Grace",
@@ -57,15 +57,15 @@
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/be/e2/38/bee2384c-1e96-4432-545b-537bd91a69a2/884977337617.jpg/600x600bb.jpg",
       "url": "https://music.apple.com/us/artist/three-days-grace/1973668?uo=4",
       "genre": "Hard Rock",
-      "checked_at": "2026-11-27T15:11:06.039Z"
+      "checked_at": "2026-12-11T22:01:46.361Z"
     },
     {
       "band": "Skillet",
       "artist": "Skillet",
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/72/cc/6a/72cc6a7f-dc6a-e51b-4ccd-1288c65a6084/712132036139_cover.jpg/600x600bb.jpg",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/55/2c/10/552c101d-1dac-0ad3-81be-98e19767d4c0/656465363459_cover.jpg/600x600bb.jpg",
       "url": "https://music.apple.com/us/artist/skillet/1750802?uo=4",
       "genre": "Rock",
-      "checked_at": "2026-11-27T15:11:06.039Z"
+      "checked_at": "2026-12-11T22:01:46.361Z"
     },
     {
       "band": "Disturbed",
@@ -73,7 +73,7 @@
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a6/1d/65/a61d654a-f53b-f753-57e0-47d7a4edd6e5/810183320082.jpg/600x600bb.jpg",
       "url": "https://music.apple.com/us/artist/disturbed/156807?uo=4",
       "genre": "Rock",
-      "checked_at": "2026-11-27T15:11:06.039Z"
+      "checked_at": "2026-12-11T22:01:46.361Z"
     },
     {
       "band": "Marilyn Manson",
@@ -81,7 +81,7 @@
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9b/ea/8b/9bea8b55-8e5e-d57a-d118-3c11029b47b5/cover.jpg/600x600bb.jpg",
       "url": "https://music.apple.com/us/artist/marilyn-manson/251375?uo=4",
       "genre": "Metal",
-      "checked_at": "2026-11-27T15:11:06.039Z"
+      "checked_at": "2026-12-11T22:01:46.361Z"
     },
     {
       "band": "Nine Inch Nails",
@@ -89,15 +89,15 @@
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/76/79/21/767921a2-c9d0-9618-32a3-ebe8fcb9c723/25UMGIM93266.rgb.jpg/600x600bb.jpg",
       "url": "https://music.apple.com/us/artist/nine-inch-nails/107917?uo=4",
       "genre": "Alternative",
-      "checked_at": "2026-11-27T15:11:06.039Z"
+      "checked_at": "2026-12-11T22:01:46.361Z"
     },
     {
       "band": "Bullet for My Valentine",
       "artist": "Bullet for My Valentine",
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/bb/2a/bf/bb2abfbf-6e03-db6c-4341-78bc680d3a95/886445528794.jpg/600x600bb.jpg",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/68/6c/9d/686c9d23-e3b0-0476-ef66-a1413a863629/5400863115005_cover.jpg/600x600bb.jpg",
       "url": "https://music.apple.com/us/artist/bullet-for-my-valentine/50077521?uo=4",
-      "genre": "Hard Rock",
-      "checked_at": "2026-11-27T15:11:06.039Z"
+      "genre": "Metal",
+      "checked_at": "2026-12-11T22:01:46.361Z"
     },
     {
       "band": "A Day to Remember",
@@ -105,7 +105,7 @@
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/47/69/49/4769492c-5864-60ac-1bc7-31b8eeee05b6/19CRGIM19264.rgb.jpg/600x600bb.jpg",
       "url": "https://music.apple.com/us/artist/a-day-to-remember/59925710?uo=4",
       "genre": "Rock",
-      "checked_at": "2026-11-27T15:11:06.039Z"
+      "checked_at": "2026-12-11T22:01:46.361Z"
     },
     {
       "band": "Falling in Reverse",
@@ -113,7 +113,7 @@
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/d4/a6/33/d4a6335a-6f0d-b153-745d-cb388be12f0e/0045778753253.png/600x600bb.jpg",
       "url": "https://music.apple.com/us/artist/falling-in-reverse/439592053?uo=4",
       "genre": "Rock",
-      "checked_at": "2026-11-27T15:11:06.039Z"
+      "checked_at": "2026-12-11T22:01:46.361Z"
     },
     {
       "band": "Motionless In White",
@@ -121,7 +121,7 @@
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/f7/f9/89/f7f989d9-6395-e07c-acd1-d9d681788a28/075679803184.jpg/600x600bb.jpg",
       "url": "https://music.apple.com/us/artist/motionless-in-white/266666216?uo=4",
       "genre": "Metal",
-      "checked_at": "2026-11-27T15:11:06.039Z"
+      "checked_at": "2026-12-11T22:01:46.361Z"
     },
     {
       "band": "Halestorm",
@@ -129,23 +129,23 @@
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/16/79/f1/1679f199-d5ae-d4b4-66f5-7425f4bfa22a/mzi.qqkfxhab.jpg/600x600bb.jpg",
       "url": "https://music.apple.com/us/artist/halestorm/3969358?uo=4",
       "genre": "Hard Rock",
-      "checked_at": "2026-11-27T15:11:06.039Z"
+      "checked_at": "2026-12-11T22:01:46.361Z"
     },
     {
       "band": "Starset",
       "artist": "STARSET",
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ee/b5/27/eeb527cf-f8c1-1f1c-fff7-f481bf8ed430/26CRGIM57906.rgb.jpg/600x600bb.jpg",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/28/0f/bc/280fbc08-3f98-3d04-b0a1-0d73455920ef/26CRGIM57298.rgb.jpg/600x600bb.jpg",
       "url": "https://music.apple.com/us/artist/starset/669248603?uo=4",
       "genre": "Rock",
-      "checked_at": "2026-11-27T15:11:06.039Z"
+      "checked_at": "2026-12-11T22:01:46.361Z"
     },
     {
       "band": "I Prevail",
-      "artist": "Halestorm & I Prevail",
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5d/20/39/5d2039b4-0fc7-e810-3fef-2c16ef7ca941/075679645333.jpg/600x600bb.jpg",
-      "url": "https://music.apple.com/us/artist/halestorm/3969358?uo=4",
-      "genre": "Hard Rock",
-      "checked_at": "2026-11-27T15:11:06.039Z"
+      "artist": "I Prevail",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/a3/bd/e3/a3bde3fe-96f7-90dc-a600-64acca63f683/20CRGIM22663.rgb.jpg/600x600bb.jpg",
+      "url": "https://music.apple.com/us/artist/i-prevail/948448824?uo=4",
+      "genre": "Rock",
+      "checked_at": "2026-12-11T22:01:46.361Z"
     },
     {
       "band": "We Came As Romans",
@@ -153,7 +153,7 @@
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/84/c6/18/84c618ff-8e33-3723-af84-a1efdab4c385/886443327146.jpg/600x600bb.jpg",
       "url": "https://music.apple.com/us/artist/we-came-as-romans/314821088?uo=4",
       "genre": "Metal",
-      "checked_at": "2026-11-27T15:11:06.039Z"
+      "checked_at": "2026-12-11T22:01:46.361Z"
     },
     {
       "band": "Architects",
@@ -161,7 +161,7 @@
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d8/7c/a9/d87ca961-1516-be6c-fc23-b6106546294e/0045778811496.png/600x600bb.jpg",
       "url": "https://music.apple.com/us/artist/architects/182821355?uo=4",
       "genre": "Rock",
-      "checked_at": "2026-11-27T15:11:06.039Z"
+      "checked_at": "2026-12-11T22:01:46.361Z"
     },
     {
       "band": "Memphis May Fire",
@@ -169,7 +169,7 @@
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/98/db/f9/98dbf9b9-e340-eaac-0eed-c08b6c6f7caa/4099964132786.jpg/600x600bb.jpg",
       "url": "https://music.apple.com/us/artist/memphis-may-fire/216327509?uo=4",
       "genre": "Rock",
-      "checked_at": "2026-11-27T15:11:06.039Z"
+      "checked_at": "2026-12-11T22:01:46.361Z"
     },
     {
       "band": "Of Mice & Men",
@@ -177,7 +177,7 @@
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/8e/c0/f4/8ec0f491-b571-14b8-0bfa-c42538734ef4/0854132001578.jpg/600x600bb.jpg",
       "url": "https://music.apple.com/us/artist/of-mice-men/127357180?uo=4",
       "genre": "Metal",
-      "checked_at": "2026-11-27T15:11:06.039Z"
+      "checked_at": "2026-12-11T22:01:46.361Z"
     },
     {
       "band": "Escape the Fate",
@@ -185,7 +185,7 @@
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/71/b5/02/71b502be-ef3c-9693-4272-d09f5ae6370c/00602527533216.rgb.jpg/600x600bb.jpg",
       "url": "https://music.apple.com/us/artist/escape-the-fate/145719026?uo=4",
       "genre": "Hard Rock",
-      "checked_at": "2026-11-27T15:11:06.039Z"
+      "checked_at": "2026-12-11T22:01:46.361Z"
     },
     {
       "band": "Atreyu",
@@ -193,23 +193,23 @@
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/06/f2/7a/06f27a57-c60e-7371-1c1c-6e9bd12adb24/00886445822472.rgb.jpg/600x600bb.jpg",
       "url": "https://music.apple.com/us/artist/atreyu/6095061?uo=4",
       "genre": "Rock",
-      "checked_at": "2026-11-27T15:11:06.039Z"
+      "checked_at": "2026-12-11T22:01:46.361Z"
     },
     {
       "band": "In This Moment",
-      "artist": "In This Moment",
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music3/v4/5a/12/1f/5a121fca-fcee-ecca-23ae-bcff469580bb/886443557925.jpg/600x600bb.jpg",
-      "url": "https://music.apple.com/us/artist/in-this-moment/204641943?uo=4",
-      "genre": "Hard Rock",
-      "checked_at": "2026-11-27T15:11:06.039Z"
+      "artist": "Hazy",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/eb/46/69/eb4669aa-7262-550b-c1fd-a210eb8e4e1e/5059806451085_cover.jpg/600x600bb.jpg",
+      "url": "https://music.apple.com/us/artist/hazy/1479416641?uo=4",
+      "genre": "Alternative",
+      "checked_at": "2026-12-11T22:01:46.361Z"
     },
     {
       "band": "Hollywood Undead",
       "artist": "Hollywood Undead",
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/6a/1e/e7/6a1ee700-c619-d432-4f8a-d8a411eeef64/00602517853041.rgb.jpg/600x600bb.jpg",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/fb/21/3b/fb213bd9-41cf-89cc-82d9-4dabb1369cd7/00602527713960.rgb.jpg/600x600bb.jpg",
       "url": "https://music.apple.com/us/artist/hollywood-undead/285976572?uo=4",
       "genre": "Hard Rock",
-      "checked_at": "2026-11-27T15:11:06.039Z"
+      "checked_at": "2026-12-11T22:01:46.361Z"
     },
     {
       "band": "Garbage",
@@ -217,7 +217,7 @@
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/60/ab/1e/60ab1ef7-2a86-65f5-4c63-39847b7edb11/00602547364920.rgb.jpg/600x600bb.jpg",
       "url": "https://music.apple.com/us/artist/garbage/109997?uo=4",
       "genre": "Alternative",
-      "checked_at": "2026-11-27T15:11:06.039Z"
+      "checked_at": "2026-12-11T22:01:46.361Z"
     },
     {
       "band": "Flyleaf",
@@ -225,7 +225,7 @@
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/8f/e4/92/8fe492bf-8899-93a0-8261-2cd16ca85f86/16UMGIM81029.rgb.jpg/600x600bb.jpg",
       "url": "https://music.apple.com/us/artist/flyleaf/27653104?uo=4",
       "genre": "Rock",
-      "checked_at": "2026-11-27T15:11:06.039Z"
+      "checked_at": "2026-12-11T22:01:46.361Z"
     },
     {
       "band": "The Score",
@@ -233,7 +233,7 @@
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/6c/3d/cc/6c3dcc59-9198-d526-e832-4b3f938a4f57/192641943683_Cover.jpg/600x600bb.jpg",
       "url": "https://music.apple.com/us/artist/the-score/869130954?uo=4",
       "genre": "Pop/Rock",
-      "checked_at": "2026-11-27T15:11:06.039Z"
+      "checked_at": "2026-12-11T22:01:46.361Z"
     },
     {
       "band": "Three Doors Down",
@@ -241,7 +241,7 @@
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/0b/c1/03/0bc10342-a863-560f-15ef-0348f49d23e6/12UMGIM57106.rgb.jpg/600x600bb.jpg",
       "url": "https://music.apple.com/us/artist/3-doors-down/101604?uo=4",
       "genre": "Rock",
-      "checked_at": "2026-11-27T15:11:06.039Z"
+      "checked_at": "2026-12-11T22:01:46.361Z"
     },
     {
       "band": "Pop Evil",
@@ -249,7 +249,7 @@
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/16/b6/7e/16b67e4e-9b1c-f868-2531-b0ce8e107034/pe_cover1_HIRES.jpg/600x600bb.jpg",
       "url": "https://music.apple.com/us/artist/pop-evil/441597923?uo=4",
       "genre": "Hard Rock",
-      "checked_at": "2026-11-27T15:11:06.039Z"
+      "checked_at": "2026-12-11T22:01:46.361Z"
     },
     {
       "band": "Crossfade",
@@ -257,23 +257,23 @@
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/de/65/df/de65dfbc-04be-43d3-d774-cad244c9bbea/mzi.aiukqtpj.jpg/600x600bb.jpg",
       "url": "https://music.apple.com/us/artist/crossfade/5365062?uo=4",
       "genre": "Hard Rock",
-      "checked_at": "2026-11-27T15:11:06.039Z"
+      "checked_at": "2026-12-11T22:01:46.361Z"
     },
     {
       "band": "From Ashes to New",
-      "artist": "Excision, Sullivan King & From Ashes to New",
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/80/be/99/80be9976-0211-5aa2-d497-ec79481eadd6/810060817346.png/600x600bb.jpg",
-      "url": "https://music.apple.com/us/artist/excision/287726822?uo=4",
-      "genre": "Dubstep",
-      "checked_at": "2026-11-27T15:11:06.039Z"
+      "artist": "From Ashes to New",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/b4/ec/a6/b4eca6c3-c070-aef7-721f-1a5085ecb963/849320071105.png/600x600bb.jpg",
+      "url": "https://music.apple.com/us/artist/from-ashes-to-new/688645097?uo=4",
+      "genre": "Hard Rock",
+      "checked_at": "2026-12-11T22:01:46.361Z"
     },
     {
       "band": "Dead By April",
       "artist": "Dead By April",
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/eb/9e/b8/eb9eb837-44fa-87af-a44a-784a45dfe0c4/00602527808222.rgb.jpg/600x600bb.jpg",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/bd/3a/e8/bd3ae85f-2dbb-e1f4-caf1-840bd86099ee/00602527051352.rgb.jpg/600x600bb.jpg",
       "url": "https://music.apple.com/us/artist/dead-by-april/307522520?uo=4",
       "genre": "Rock",
-      "checked_at": "2026-11-27T15:11:06.039Z"
+      "checked_at": "2026-12-11T22:01:46.361Z"
     },
     {
       "band": "Our Last Night",
@@ -281,7 +281,7 @@
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/11/d4/a7/11d4a7fa-7c8e-16d7-0eb6-56ff8e66eb47/1413517.jpg/600x600bb.jpg",
       "url": "https://music.apple.com/us/artist/our-last-night/274552725?uo=4",
       "genre": "Rock",
-      "checked_at": "2026-11-27T15:11:06.039Z"
+      "checked_at": "2026-12-11T22:01:46.361Z"
     },
     {
       "band": "Nothing More",
@@ -289,7 +289,7 @@
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/6b/fc/93/6bfc9316-bc8e-c303-f034-23a5ddd79251/846070064302.png/600x600bb.jpg",
       "url": "https://music.apple.com/us/artist/nothing-more/18531379?uo=4",
       "genre": "Metal",
-      "checked_at": "2026-11-27T15:11:06.039Z"
+      "checked_at": "2026-12-11T22:01:46.361Z"
     },
     {
       "band": "Nine Lashes",
@@ -297,7 +297,7 @@
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/ff/78/25/ff78257a-0aa1-419e-6246-8912b896a230/195497465903.jpg/600x600bb.jpg",
       "url": "https://music.apple.com/us/artist/nine-lashes/320831800?uo=4",
       "genre": "Christian Rock",
-      "checked_at": "2026-11-27T15:11:06.039Z"
+      "checked_at": "2026-12-11T22:01:46.361Z"
     },
     {
       "band": "The White Stripes",
@@ -305,7 +305,7 @@
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/07/25/09/0725098a-09f4-f240-e551-94384a590371/886448799009.jpg/600x600bb.jpg",
       "url": "https://music.apple.com/us/artist/the-white-stripes/2456318?uo=4",
       "genre": "Alternative",
-      "checked_at": "2026-11-27T15:11:06.039Z"
+      "checked_at": "2026-12-11T22:01:46.361Z"
     },
     {
       "band": "Icon for Hire",
@@ -313,7 +313,7 @@
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/2b/f3/cc/2bf3ccd9-4ad2-6fe6-8bde-5473ca9f89b0/05099995427454.rgb.jpg/600x600bb.jpg",
       "url": "https://music.apple.com/us/artist/icon-for-hire/443877750?uo=4",
       "genre": "Adult Alternative",
-      "checked_at": "2026-11-27T15:11:06.039Z"
+      "checked_at": "2026-12-11T22:01:46.361Z"
     },
     {
       "band": "Fireflight",
@@ -321,23 +321,23 @@
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/85/c5/c2/85c5c265-395a-efcd-75ce-13b1235ed62f/083061036355.jpg/600x600bb.jpg",
       "url": "https://music.apple.com/us/artist/fireflight/49618793?uo=4",
       "genre": "Christian",
-      "checked_at": "2026-11-27T15:11:06.039Z"
+      "checked_at": "2026-12-11T22:01:46.361Z"
     },
     {
       "band": "Smash Into Pieces",
       "artist": "Smash Into Pieces",
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d8/65/60/d86560c1-9842-2c70-f0d2-1e88ff3e1473/711641142119.jpg/600x600bb.jpg",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/a1/06/e2/a106e26b-778b-e7e7-206c-43c4257276dc/194491156138.jpg/600x600bb.jpg",
       "url": "https://music.apple.com/us/artist/smash-into-pieces/319529992?uo=4",
       "genre": "Alternative",
-      "checked_at": "2026-11-27T15:11:06.039Z"
+      "checked_at": "2026-12-11T22:01:46.361Z"
     },
     {
       "band": "Tetrarch",
       "artist": "Tetrarch",
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f0/d8/96/f0d8964a-f383-c0e0-0a54-6c190fbbe34e/810166860642.jpg/600x600bb.jpg",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/14/5f/c2/145fc2e7-951d-5376-33c2-ef34ab3106e2/840588140657.jpg/600x600bb.jpg",
       "url": "https://music.apple.com/us/artist/tetrarch/443431324?uo=4",
       "genre": "Metal",
-      "checked_at": "2026-11-27T15:11:06.039Z"
+      "checked_at": "2026-12-11T22:01:46.361Z"
     },
     {
       "band": "Stitched Up Heart",
@@ -345,23 +345,23 @@
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/be/a1/e6/bea1e678-e009-8fe8-dae1-8fe859507378/886445872170.jpg/600x600bb.jpg",
       "url": "https://music.apple.com/us/artist/stitched-up-heart/407718096?uo=4",
       "genre": "Hard Rock",
-      "checked_at": "2026-11-27T15:11:06.039Z"
+      "checked_at": "2026-12-11T22:01:46.361Z"
     },
     {
       "band": "Fame on Fire",
-      "artist": "Fame on Fire & Hopelessly Devoted To You",
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a3/de/e3/a3dee3aa-ac54-ac06-652d-bcd0635d8174/2173.jpg/600x600bb.jpg",
+      "artist": "Fame on Fire",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/fe/bc/b2/febcb212-d27f-41c2-f619-4d1eee387321/859723516998.jpg/600x600bb.jpg",
       "url": "https://music.apple.com/us/artist/fame-on-fire/932599553?uo=4",
       "genre": "Rock",
-      "checked_at": "2026-11-27T15:11:06.039Z"
+      "checked_at": "2026-12-11T22:01:46.361Z"
     },
     {
       "band": "Fight the Fade",
       "artist": "Fight The Fade",
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music20/v4/78/67/25/78672557-3a1e-1637-55c8-4cfd0e0e72bd/859717214329_cover.jpg/600x600bb.jpg",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b0/e2/1b/b0e21b9b-f550-3afc-7578-1b7031556b0e/732623001781.png/600x600bb.jpg",
       "url": "https://music.apple.com/us/artist/fight-the-fade/467463249?uo=4",
-      "genre": "Rock",
-      "checked_at": "2026-11-27T15:11:06.039Z"
+      "genre": "Hard Rock",
+      "checked_at": "2026-12-11T22:01:46.361Z"
     },
     {
       "band": "Dropout Kings",
