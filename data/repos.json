@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-13T19:00:16.859Z",
+  "generated_at": "2026-12-14T20:44:38.230Z",
   "user": "infinition",
-  "count": 110,
-  "total_stars": 7606,
+  "count": 113,
+  "total_stars": 7604,
   "total_forks": 499,
-  "covers": 109,
+  "covers": 112,
   "repos": [
     {
       "id": 809326864,
@@ -14,7 +14,7 @@
       "site": "https://infinition.github.io/Bjorn/",
       "description": "Bjorn is a powerful network scanning and offensive security tool for the Raspberry Pi with a 2.13-inch e-Paper HAT. It discovers network targets, identifies open ports, exposed services, and potential vulnerabilities. Bjorn can perform brute force attacks, file stealing, host zombification, and supports custom attack scripts.",
       "stars": 6432,
-      "forks_count": 381,
+      "forks_count": 380,
       "watchers": 6432,
       "open_issues": 65,
       "language": "Python",
@@ -37,7 +37,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-05T12:13:48.673Z",
-      "last_seen": "2026-12-13T19:00:16.859Z",
+      "last_seen": "2026-12-14T20:44:38.230Z",
       "missing": false
     },
     {
@@ -71,7 +71,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-05T12:13:48.673Z",
-      "last_seen": "2026-12-13T19:00:16.859Z",
+      "last_seen": "2026-12-14T20:44:38.230Z",
       "missing": false
     },
     {
@@ -81,9 +81,9 @@
       "url": "https://github.com/infinition/bjorn-detector",
       "site": null,
       "description": "Bjorn Detector: One-Click SSH Access to Your Device in a radar style",
-      "stars": 156,
+      "stars": 155,
       "forks_count": 13,
-      "watchers": 156,
+      "watchers": 155,
       "open_issues": 1,
       "language": "Python",
       "topics": [
@@ -105,7 +105,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-05T12:13:48.673Z",
-      "last_seen": "2026-12-13T19:00:16.859Z",
+      "last_seen": "2026-12-14T20:44:38.230Z",
       "missing": false
     },
     {
@@ -115,9 +115,9 @@
       "url": "https://github.com/infinition/Bjorn-Manager",
       "site": "https://infinition.github.io/Bjorn-Manager/",
       "description": "Bjorn Manager is a minimal UI that finds Bjorn devices (LAN/USB), autofills IPs, connects over SSH, runs the Bjorn installer, restarts the service, and shows basic status/logs. No terminal gymnastic just click and go.",
-      "stars": 61,
+      "stars": 60,
       "forks_count": 2,
-      "watchers": 61,
+      "watchers": 60,
       "open_issues": 0,
       "language": "HTML",
       "topics": [
@@ -139,7 +139,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-05T12:13:48.673Z",
-      "last_seen": "2026-12-13T19:00:16.859Z",
+      "last_seen": "2026-12-14T20:44:38.230Z",
       "missing": false
     },
     {
@@ -149,9 +149,9 @@
       "url": "https://github.com/infinition/Zombieland",
       "site": "https://infinition.github.io/Zombieland/",
       "description": "Zombieland is a  command and control (C2) server designed to manage and communicate multiple client machines (referred to as \"zombies\"). Encrypted communication with clients, allowing for the execution of various commands,  and persistence on Zombies. Communication between the server and Zombie is secured using symmetric encryption with  Fernet.",
-      "stars": 44,
+      "stars": 43,
       "forks_count": 5,
-      "watchers": 44,
+      "watchers": 43,
       "open_issues": 0,
       "language": "HTML",
       "topics": [
@@ -173,7 +173,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-05T12:13:48.673Z",
-      "last_seen": "2026-12-13T19:00:16.859Z",
+      "last_seen": "2026-12-14T20:44:38.230Z",
       "missing": false
     },
     {
@@ -207,7 +207,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-05T12:13:48.673Z",
-      "last_seen": "2026-12-13T19:00:16.859Z",
+      "last_seen": "2026-12-14T20:44:38.230Z",
       "missing": false
     },
     {
@@ -217,9 +217,9 @@
       "url": "https://github.com/infinition/P4wnP1-Infinition-Payloads",
       "site": "https://infinition.github.io/P4wnP1-Infinition-Payloads/",
       "description": "Compilation of HID Scripts and Payloads for P4wnP1",
-      "stars": 39,
+      "stars": 38,
       "forks_count": 6,
-      "watchers": 39,
+      "watchers": 38,
       "open_issues": 0,
       "language": "JavaScript",
       "topics": [
@@ -241,7 +241,41 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-05T12:13:48.673Z",
-      "last_seen": "2026-12-13T19:00:16.859Z",
+      "last_seen": "2026-12-14T20:44:38.230Z",
+      "missing": false
+    },
+    {
+      "id": 1350655051,
+      "name": "capybara",
+      "full_name": "infinition/capybara",
+      "url": "https://github.com/infinition/capybara",
+      "site": "https://infinition.github.io/capybara/",
+      "description": "Capybara is a bare-metal emulator for the Sonix SNC73410, compatible with Tamagotchi Paradise firmware. Written from scratch in Rust. Bring your own dump.",
+      "stars": 37,
+      "forks_count": 9,
+      "watchers": 37,
+      "open_issues": 1,
+      "language": "Rust",
+      "topics": [
+        "arm",
+        "armv7m",
+        "bare-metal",
+        "cortex-m",
+        "egui",
+        "embedded"
+      ],
+      "license": "GPL-3.0",
+      "is_fork": false,
+      "is_archived": false,
+      "is_template": false,
+      "default_branch": "main",
+      "created_at": "2026-08-29T14:34:56Z",
+      "pushed_at": "2026-12-13T22:03:49Z",
+      "image": "https://raw.githubusercontent.com/infinition/capybara/main/.github/capybara.png",
+      "image_status": "readme",
+      "previous_name": null,
+      "first_seen": "2026-08-30T09:55:15.154Z",
+      "last_seen": "2026-12-14T20:44:38.230Z",
       "missing": false
     },
     {
@@ -251,9 +285,9 @@
       "url": "https://github.com/infinition/LaRuche",
       "site": "https://infinition.github.io/LaRuche/",
       "description": "Your personal AI hive. One Rust binary, fully local, genuinely yours.",
-      "stars": 35,
+      "stars": 34,
       "forks_count": 1,
-      "watchers": 35,
+      "watchers": 34,
       "open_issues": 1,
       "language": "Rust",
       "topics": [
@@ -275,41 +309,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-05T12:13:48.673Z",
-      "last_seen": "2026-12-13T19:00:16.859Z",
-      "missing": false
-    },
-    {
-      "id": 1350655051,
-      "name": "capybara",
-      "full_name": "infinition/capybara",
-      "url": "https://github.com/infinition/capybara",
-      "site": "https://infinition.github.io/capybara/",
-      "description": "Capybara is a bare-metal emulator for the Sonix SNC73410, compatible with Tamagotchi Paradise firmware. Written from scratch in Rust. Bring your own dump.",
-      "stars": 34,
-      "forks_count": 8,
-      "watchers": 34,
-      "open_issues": 1,
-      "language": "Rust",
-      "topics": [
-        "arm",
-        "armv7m",
-        "bare-metal",
-        "cortex-m",
-        "egui",
-        "embedded"
-      ],
-      "license": "GPL-3.0",
-      "is_fork": false,
-      "is_archived": false,
-      "is_template": false,
-      "default_branch": "main",
-      "created_at": "2026-08-29T14:34:56Z",
-      "pushed_at": "2026-12-12T13:26:31Z",
-      "image": "https://raw.githubusercontent.com/infinition/capybara/main/.github/capybara.png",
-      "image_status": "readme",
-      "previous_name": null,
-      "first_seen": "2026-08-30T09:55:15.154Z",
-      "last_seen": "2026-12-13T19:00:16.859Z",
+      "last_seen": "2026-12-14T20:44:38.230Z",
       "missing": false
     },
     {
@@ -343,7 +343,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-05T12:13:48.673Z",
-      "last_seen": "2026-12-13T19:00:16.859Z",
+      "last_seen": "2026-12-14T20:44:38.230Z",
       "missing": false
     },
     {
@@ -377,41 +377,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-05T12:13:48.673Z",
-      "last_seen": "2026-12-13T19:00:16.859Z",
-      "missing": false
-    },
-    {
-      "id": 358661797,
-      "name": "Win10_LockPicker-by-Infinition",
-      "full_name": "infinition/Win10_LockPicker-by-Infinition",
-      "url": "https://github.com/infinition/Win10_LockPicker-by-Infinition",
-      "site": "https://infinition.github.io/Win10_LockPicker-by-Infinition/",
-      "description": "Automated USB Password Cracker  adapted for PwnP1 (French)",
-      "stars": 15,
-      "forks_count": 4,
-      "watchers": 15,
-      "open_issues": 0,
-      "language": "Shell",
-      "topics": [
-        "badusb",
-        "duckyscript",
-        "educational-project",
-        "hash-stealer",
-        "hid-payload",
-        "llmnr"
-      ],
-      "license": null,
-      "is_fork": false,
-      "is_archived": false,
-      "is_template": false,
-      "default_branch": "main",
-      "created_at": "2021-04-16T16:40:33Z",
-      "pushed_at": "2026-08-26T23:30:54Z",
-      "image": "https://raw.githubusercontent.com/infinition/Win10_LockPicker-by-Infinition/main/.github/Win10_LockPicker-by-Infinition.png",
-      "image_status": "readme",
-      "previous_name": null,
-      "first_seen": "2026-08-05T12:13:48.673Z",
-      "last_seen": "2026-12-13T19:00:16.859Z",
+      "last_seen": "2026-12-14T20:44:38.230Z",
       "missing": false
     },
     {
@@ -445,7 +411,41 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-05T12:13:48.673Z",
-      "last_seen": "2026-12-13T19:00:16.859Z",
+      "last_seen": "2026-12-14T20:44:38.230Z",
+      "missing": false
+    },
+    {
+      "id": 358661797,
+      "name": "Win10_LockPicker-by-Infinition",
+      "full_name": "infinition/Win10_LockPicker-by-Infinition",
+      "url": "https://github.com/infinition/Win10_LockPicker-by-Infinition",
+      "site": "https://infinition.github.io/Win10_LockPicker-by-Infinition/",
+      "description": "Automated USB Password Cracker  adapted for PwnP1 (French)",
+      "stars": 14,
+      "forks_count": 4,
+      "watchers": 14,
+      "open_issues": 0,
+      "language": "Shell",
+      "topics": [
+        "badusb",
+        "duckyscript",
+        "educational-project",
+        "hash-stealer",
+        "hid-payload",
+        "llmnr"
+      ],
+      "license": null,
+      "is_fork": false,
+      "is_archived": false,
+      "is_template": false,
+      "default_branch": "main",
+      "created_at": "2021-04-16T16:40:33Z",
+      "pushed_at": "2026-08-26T23:30:54Z",
+      "image": "https://raw.githubusercontent.com/infinition/Win10_LockPicker-by-Infinition/main/.github/Win10_LockPicker-by-Infinition.png",
+      "image_status": "readme",
+      "previous_name": null,
+      "first_seen": "2026-08-05T12:13:48.673Z",
+      "last_seen": "2026-12-14T20:44:38.230Z",
       "missing": false
     },
     {
@@ -479,41 +479,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-07T05:49:39.709Z",
-      "last_seen": "2026-12-13T19:00:16.859Z",
-      "missing": false
-    },
-    {
-      "id": 1156623554,
-      "name": "Bjorn-cortex",
-      "full_name": "infinition/Bjorn-cortex",
-      "url": "https://github.com/infinition/Bjorn-cortex",
-      "site": "https://infinition.github.io/Bjorn-cortex/",
-      "description": "Bjorn Cortex is the brain of a Swarm AI: each Bjorn explores its environment, learns from real missions, and sends anonymized feedback to the Cortex.",
-      "stars": 10,
-      "forks_count": 1,
-      "watchers": 10,
-      "open_issues": 0,
-      "language": "HTML",
-      "topics": [
-        "ai-orchestration",
-        "autonomous-agents",
-        "bjorn",
-        "cybersecurity",
-        "decision-engine",
-        "offensive-security"
-      ],
-      "license": null,
-      "is_fork": false,
-      "is_archived": false,
-      "is_template": false,
-      "default_branch": "main",
-      "created_at": "2026-02-12T21:29:23Z",
-      "pushed_at": "2026-08-26T23:30:22Z",
-      "image": "https://raw.githubusercontent.com/infinition/Bjorn-cortex/main/.github/Bjorn-cortex.png",
-      "image_status": "readme",
-      "previous_name": null,
-      "first_seen": "2026-08-05T12:13:48.673Z",
-      "last_seen": "2026-12-13T19:00:16.859Z",
+      "last_seen": "2026-12-14T20:44:38.230Z",
       "missing": false
     },
     {
@@ -547,27 +513,27 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-09-12T08:37:22.321Z",
-      "last_seen": "2026-12-13T19:00:16.859Z",
+      "last_seen": "2026-12-14T20:44:38.230Z",
       "missing": false
     },
     {
-      "id": 1183709329,
-      "name": "bjorn-chaos-lab",
-      "full_name": "infinition/bjorn-chaos-lab",
-      "url": "https://github.com/infinition/bjorn-chaos-lab",
-      "site": "https://infinition.github.io/bjorn-chaos-lab/",
-      "description": "Automated vulnerable machine deployer for penetration testing training and CTF challenges. Deploys Docker containers with multiple configurable attack surfaces over SSH, managed through a web UI with real-time feedback.",
+      "id": 1156623554,
+      "name": "Bjorn-cortex",
+      "full_name": "infinition/Bjorn-cortex",
+      "url": "https://github.com/infinition/Bjorn-cortex",
+      "site": "https://infinition.github.io/Bjorn-cortex/",
+      "description": "Bjorn Cortex is the brain of a Swarm AI: each Bjorn explores its environment, learns from real missions, and sends anonymized feedback to the Cortex.",
       "stars": 9,
-      "forks_count": 0,
+      "forks_count": 1,
       "watchers": 9,
       "open_issues": 0,
-      "language": "Python",
+      "language": "HTML",
       "topics": [
+        "ai-orchestration",
+        "autonomous-agents",
         "bjorn",
-        "chaos-engineering",
-        "ctf",
         "cybersecurity",
-        "docker-lab",
+        "decision-engine",
         "offensive-security"
       ],
       "license": null,
@@ -575,13 +541,13 @@
       "is_archived": false,
       "is_template": false,
       "default_branch": "main",
-      "created_at": "2026-03-16T22:00:47Z",
-      "pushed_at": "2026-08-26T23:30:55Z",
-      "image": "https://raw.githubusercontent.com/infinition/bjorn-chaos-lab/main/.github/bjorn-chaos-lab.png",
+      "created_at": "2026-02-12T21:29:23Z",
+      "pushed_at": "2026-08-26T23:30:22Z",
+      "image": "https://raw.githubusercontent.com/infinition/Bjorn-cortex/main/.github/Bjorn-cortex.png",
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-05T12:13:48.673Z",
-      "last_seen": "2026-12-13T19:00:16.859Z",
+      "last_seen": "2026-12-14T20:44:38.230Z",
       "missing": false
     },
     {
@@ -615,7 +581,41 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-05T12:13:48.673Z",
-      "last_seen": "2026-12-13T19:00:16.859Z",
+      "last_seen": "2026-12-14T20:44:38.230Z",
+      "missing": false
+    },
+    {
+      "id": 1183709329,
+      "name": "bjorn-chaos-lab",
+      "full_name": "infinition/bjorn-chaos-lab",
+      "url": "https://github.com/infinition/bjorn-chaos-lab",
+      "site": "https://infinition.github.io/bjorn-chaos-lab/",
+      "description": "Automated vulnerable machine deployer for penetration testing training and CTF challenges. Deploys Docker containers with multiple configurable attack surfaces over SSH, managed through a web UI with real-time feedback.",
+      "stars": 8,
+      "forks_count": 0,
+      "watchers": 8,
+      "open_issues": 0,
+      "language": "Python",
+      "topics": [
+        "bjorn",
+        "chaos-engineering",
+        "ctf",
+        "cybersecurity",
+        "docker-lab",
+        "offensive-security"
+      ],
+      "license": null,
+      "is_fork": false,
+      "is_archived": false,
+      "is_template": false,
+      "default_branch": "main",
+      "created_at": "2026-03-16T22:00:47Z",
+      "pushed_at": "2026-08-26T23:30:55Z",
+      "image": "https://raw.githubusercontent.com/infinition/bjorn-chaos-lab/main/.github/bjorn-chaos-lab.png",
+      "image_status": "readme",
+      "previous_name": null,
+      "first_seen": "2026-08-05T12:13:48.673Z",
+      "last_seen": "2026-12-14T20:44:38.230Z",
       "missing": false
     },
     {
@@ -649,7 +649,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-16T04:48:24.938Z",
-      "last_seen": "2026-12-13T19:00:16.859Z",
+      "last_seen": "2026-12-14T20:44:38.230Z",
       "missing": false
     },
     {
@@ -683,7 +683,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-05T12:13:48.673Z",
-      "last_seen": "2026-12-13T19:00:16.859Z",
+      "last_seen": "2026-12-14T20:44:38.230Z",
       "missing": false
     },
     {
@@ -717,7 +717,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-05T12:13:48.673Z",
-      "last_seen": "2026-12-13T19:00:16.859Z",
+      "last_seen": "2026-12-14T20:44:38.230Z",
       "missing": false
     },
     {
@@ -751,7 +751,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-12T23:55:30.705Z",
-      "last_seen": "2026-12-13T19:00:16.859Z",
+      "last_seen": "2026-12-14T20:44:38.230Z",
       "missing": false
     },
     {
@@ -785,7 +785,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-05T12:13:48.673Z",
-      "last_seen": "2026-12-13T19:00:16.859Z",
+      "last_seen": "2026-12-14T20:44:38.230Z",
       "missing": false
     },
     {
@@ -819,7 +819,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-05T12:13:48.673Z",
-      "last_seen": "2026-12-13T19:00:16.859Z",
+      "last_seen": "2026-12-14T20:44:38.230Z",
       "missing": false
     },
     {
@@ -853,7 +853,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-05T12:13:48.673Z",
-      "last_seen": "2026-12-13T19:00:16.859Z",
+      "last_seen": "2026-12-14T20:44:38.230Z",
       "missing": false
     },
     {
@@ -887,7 +887,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-05T12:13:48.673Z",
-      "last_seen": "2026-12-13T19:00:16.859Z",
+      "last_seen": "2026-12-14T20:44:38.230Z",
       "missing": false
     },
     {
@@ -921,7 +921,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-05T12:13:48.673Z",
-      "last_seen": "2026-12-13T19:00:16.859Z",
+      "last_seen": "2026-12-14T20:44:38.230Z",
       "missing": false
     },
     {
@@ -955,7 +955,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-05T12:13:48.673Z",
-      "last_seen": "2026-12-13T19:00:16.859Z",
+      "last_seen": "2026-12-14T20:44:38.230Z",
       "missing": false
     },
     {
@@ -989,7 +989,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-05T12:13:48.673Z",
-      "last_seen": "2026-12-13T19:00:16.859Z",
+      "last_seen": "2026-12-14T20:44:38.230Z",
       "missing": false
     },
     {
@@ -1023,7 +1023,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-05T12:13:48.673Z",
-      "last_seen": "2026-12-13T19:00:16.859Z",
+      "last_seen": "2026-12-14T20:44:38.230Z",
       "missing": false
     },
     {
@@ -1057,7 +1057,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-05T12:13:48.673Z",
-      "last_seen": "2026-12-13T19:00:16.859Z",
+      "last_seen": "2026-12-14T20:44:38.230Z",
       "missing": false
     },
     {
@@ -1091,7 +1091,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-05T12:13:48.673Z",
-      "last_seen": "2026-12-13T19:00:16.859Z",
+      "last_seen": "2026-12-14T20:44:38.230Z",
       "missing": false
     },
     {
@@ -1125,7 +1125,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-05T12:13:48.673Z",
-      "last_seen": "2026-12-13T19:00:16.859Z",
+      "last_seen": "2026-12-14T20:44:38.230Z",
       "missing": false
     },
     {
@@ -1159,7 +1159,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-10T05:42:53.469Z",
-      "last_seen": "2026-12-13T19:00:16.859Z",
+      "last_seen": "2026-12-14T20:44:38.230Z",
       "missing": false
     },
     {
@@ -1193,7 +1193,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-05T12:13:48.673Z",
-      "last_seen": "2026-12-13T19:00:16.859Z",
+      "last_seen": "2026-12-14T20:44:38.230Z",
       "missing": false
     },
     {
@@ -1227,7 +1227,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-05T12:13:48.673Z",
-      "last_seen": "2026-12-13T19:00:16.859Z",
+      "last_seen": "2026-12-14T20:44:38.230Z",
       "missing": false
     },
     {
@@ -1261,7 +1261,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-24T23:27:52.997Z",
-      "last_seen": "2026-12-13T19:00:16.859Z",
+      "last_seen": "2026-12-14T20:44:38.230Z",
       "missing": false
     },
     {
@@ -1295,7 +1295,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-09-05T08:20:38.878Z",
-      "last_seen": "2026-12-13T19:00:16.859Z",
+      "last_seen": "2026-12-14T20:44:38.230Z",
       "missing": false
     },
     {
@@ -1329,7 +1329,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-05T12:13:48.673Z",
-      "last_seen": "2026-12-13T19:00:16.859Z",
+      "last_seen": "2026-12-14T20:44:38.230Z",
       "missing": false
     },
     {
@@ -1363,7 +1363,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-05T12:13:48.673Z",
-      "last_seen": "2026-12-13T19:00:16.859Z",
+      "last_seen": "2026-12-14T20:44:38.230Z",
       "missing": false
     },
     {
@@ -1397,7 +1397,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-05T12:13:48.673Z",
-      "last_seen": "2026-12-13T19:00:16.859Z",
+      "last_seen": "2026-12-14T20:44:38.230Z",
       "missing": false
     },
     {
@@ -1431,7 +1431,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-05T12:13:48.673Z",
-      "last_seen": "2026-12-13T19:00:16.859Z",
+      "last_seen": "2026-12-14T20:44:38.230Z",
       "missing": false
     },
     {
@@ -1465,7 +1465,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-05T12:13:48.673Z",
-      "last_seen": "2026-12-13T19:00:16.859Z",
+      "last_seen": "2026-12-14T20:44:38.230Z",
       "missing": false
     },
     {
@@ -1499,7 +1499,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-05T12:13:48.673Z",
-      "last_seen": "2026-12-13T19:00:16.859Z",
+      "last_seen": "2026-12-14T20:44:38.230Z",
       "missing": false
     },
     {
@@ -1528,12 +1528,12 @@
       "is_template": false,
       "default_branch": "main",
       "created_at": "2021-05-02T01:11:32Z",
-      "pushed_at": "2026-12-12T20:52:07Z",
+      "pushed_at": "2026-12-13T20:00:47Z",
       "image": "https://www.buymeacoffee.com/assets/img/custom_images/orange_img.png",
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-05T12:13:48.673Z",
-      "last_seen": "2026-12-13T19:00:16.859Z",
+      "last_seen": "2026-12-14T20:44:38.230Z",
       "missing": false
     },
     {
@@ -1567,7 +1567,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-05T12:13:48.673Z",
-      "last_seen": "2026-12-13T19:00:16.859Z",
+      "last_seen": "2026-12-14T20:44:38.230Z",
       "missing": false
     },
     {
@@ -1601,7 +1601,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-05T12:13:48.673Z",
-      "last_seen": "2026-12-13T19:00:16.859Z",
+      "last_seen": "2026-12-14T20:44:38.230Z",
       "missing": false
     },
     {
@@ -1635,7 +1635,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-05T12:13:48.673Z",
-      "last_seen": "2026-12-13T19:00:16.859Z",
+      "last_seen": "2026-12-14T20:44:38.230Z",
       "missing": false
     },
     {
@@ -1669,7 +1669,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-05T12:13:48.673Z",
-      "last_seen": "2026-12-13T19:00:16.859Z",
+      "last_seen": "2026-12-14T20:44:38.230Z",
       "missing": false
     },
     {
@@ -1703,7 +1703,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-12-08T15:26:33.895Z",
-      "last_seen": "2026-12-13T19:00:16.859Z",
+      "last_seen": "2026-12-14T20:44:38.230Z",
       "missing": false
     },
     {
@@ -1737,7 +1737,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-05T12:13:48.673Z",
-      "last_seen": "2026-12-13T19:00:16.859Z",
+      "last_seen": "2026-12-14T20:44:38.230Z",
       "missing": false
     },
     {
@@ -1771,7 +1771,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-05T12:13:48.673Z",
-      "last_seen": "2026-12-13T19:00:16.859Z",
+      "last_seen": "2026-12-14T20:44:38.230Z",
       "missing": false
     },
     {
@@ -1805,7 +1805,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-05T12:13:48.673Z",
-      "last_seen": "2026-12-13T19:00:16.859Z",
+      "last_seen": "2026-12-14T20:44:38.230Z",
       "missing": false
     },
     {
@@ -1839,7 +1839,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-05T12:13:48.673Z",
-      "last_seen": "2026-12-13T19:00:16.859Z",
+      "last_seen": "2026-12-14T20:44:38.230Z",
       "missing": false
     },
     {
@@ -1873,7 +1873,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-05T12:13:48.673Z",
-      "last_seen": "2026-12-13T19:00:16.859Z",
+      "last_seen": "2026-12-14T20:44:38.230Z",
       "missing": false
     },
     {
@@ -1907,7 +1907,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-09T05:17:08.789Z",
-      "last_seen": "2026-12-13T19:00:16.859Z",
+      "last_seen": "2026-12-14T20:44:38.230Z",
       "missing": false
     },
     {
@@ -1941,7 +1941,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-05T12:13:48.673Z",
-      "last_seen": "2026-12-13T19:00:16.859Z",
+      "last_seen": "2026-12-14T20:44:38.230Z",
       "missing": false
     },
     {
@@ -1975,7 +1975,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-05T12:13:48.673Z",
-      "last_seen": "2026-12-13T19:00:16.859Z",
+      "last_seen": "2026-12-14T20:44:38.230Z",
       "missing": false
     },
     {
@@ -2009,7 +2009,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-05T12:13:48.673Z",
-      "last_seen": "2026-12-13T19:00:16.859Z",
+      "last_seen": "2026-12-14T20:44:38.230Z",
       "missing": false
     },
     {
@@ -2043,7 +2043,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-05T12:13:48.673Z",
-      "last_seen": "2026-12-13T19:00:16.859Z",
+      "last_seen": "2026-12-14T20:44:38.230Z",
       "missing": false
     },
     {
@@ -2077,7 +2077,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-05T12:13:48.673Z",
-      "last_seen": "2026-12-13T19:00:16.859Z",
+      "last_seen": "2026-12-14T20:44:38.230Z",
       "missing": false
     },
     {
@@ -2111,7 +2111,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-05T12:13:48.673Z",
-      "last_seen": "2026-12-13T19:00:16.859Z",
+      "last_seen": "2026-12-14T20:44:38.230Z",
       "missing": false
     },
     {
@@ -2145,7 +2145,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-09-30T13:21:34.237Z",
-      "last_seen": "2026-12-13T19:00:16.859Z",
+      "last_seen": "2026-12-14T20:44:38.230Z",
       "missing": false
     },
     {
@@ -2179,7 +2179,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-05T12:13:48.673Z",
-      "last_seen": "2026-12-13T19:00:16.859Z",
+      "last_seen": "2026-12-14T20:44:38.230Z",
       "missing": false
     },
     {
@@ -2213,7 +2213,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-05T12:13:48.673Z",
-      "last_seen": "2026-12-13T19:00:16.859Z",
+      "last_seen": "2026-12-14T20:44:38.230Z",
       "missing": false
     },
     {
@@ -2222,19 +2222,19 @@
       "full_name": "infinition/orbis",
       "url": "https://github.com/infinition/orbis",
       "site": null,
-      "description": "Assistant vocal local pour macOS : mot d'éveil Orbis, SpeechAnalyzer, Gemma via MLX et synthèse Piper, Kokoro ou Apple.",
+      "description": "Assistant vocal local pour macOS avec compagnon ESP32-S3 : mot d'éveil Orbis, SpeechAnalyzer, Gemma via MLX et synthèse Piper, Kokoro ou Apple.",
       "stars": 2,
       "forks_count": 0,
       "watchers": 2,
       "open_issues": 0,
-      "language": "Python",
+      "language": "Rust",
       "topics": [
         "apple-speech",
+        "esp32",
+        "esp32-s3",
         "fastapi",
         "french",
-        "gemma",
-        "local-first",
-        "mlx"
+        "gemma"
       ],
       "license": "MIT",
       "is_fork": false,
@@ -2242,12 +2242,12 @@
       "is_template": false,
       "default_branch": "main",
       "created_at": "2026-11-30T15:51:50Z",
-      "pushed_at": "2026-11-30T16:07:19Z",
+      "pushed_at": "2026-12-14T15:58:05Z",
       "image": "https://raw.githubusercontent.com/infinition/orbis/main/.github/orbis.png",
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-12-01T22:32:57.811Z",
-      "last_seen": "2026-12-13T19:00:16.859Z",
+      "last_seen": "2026-12-14T20:44:38.230Z",
       "missing": false
     },
     {
@@ -2281,7 +2281,7 @@
       "image_status": "none",
       "previous_name": null,
       "first_seen": "2026-08-05T12:13:48.673Z",
-      "last_seen": "2026-12-13T19:00:16.859Z",
+      "last_seen": "2026-12-14T20:44:38.230Z",
       "missing": false
     },
     {
@@ -2315,7 +2315,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-12T05:44:54.828Z",
-      "last_seen": "2026-12-13T19:00:16.859Z",
+      "last_seen": "2026-12-14T20:44:38.230Z",
       "missing": false
     },
     {
@@ -2349,7 +2349,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-12T23:55:30.705Z",
-      "last_seen": "2026-12-13T19:00:16.859Z",
+      "last_seen": "2026-12-14T20:44:38.230Z",
       "missing": false
     },
     {
@@ -2383,7 +2383,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-05T12:13:48.673Z",
-      "last_seen": "2026-12-13T19:00:16.859Z",
+      "last_seen": "2026-12-14T20:44:38.230Z",
       "missing": false
     },
     {
@@ -2417,7 +2417,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-05T12:13:48.673Z",
-      "last_seen": "2026-12-13T19:00:16.859Z",
+      "last_seen": "2026-12-14T20:44:38.230Z",
       "missing": false
     },
     {
@@ -2451,7 +2451,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-05T12:13:48.673Z",
-      "last_seen": "2026-12-13T19:00:16.859Z",
+      "last_seen": "2026-12-14T20:44:38.230Z",
       "missing": false
     },
     {
@@ -2485,7 +2485,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-05T12:13:48.673Z",
-      "last_seen": "2026-12-13T19:00:16.859Z",
+      "last_seen": "2026-12-14T20:44:38.230Z",
       "missing": false
     },
     {
@@ -2519,7 +2519,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-05T12:13:48.673Z",
-      "last_seen": "2026-12-13T19:00:16.859Z",
+      "last_seen": "2026-12-14T20:44:38.230Z",
       "missing": false
     },
     {
@@ -2553,7 +2553,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-05T12:13:48.673Z",
-      "last_seen": "2026-12-13T19:00:16.859Z",
+      "last_seen": "2026-12-14T20:44:38.230Z",
       "missing": false
     },
     {
@@ -2587,7 +2587,41 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-05T12:13:48.673Z",
-      "last_seen": "2026-12-13T19:00:16.859Z",
+      "last_seen": "2026-12-14T20:44:38.230Z",
+      "missing": false
+    },
+    {
+      "id": 1495574546,
+      "name": "Axolotl",
+      "full_name": "infinition/Axolotl",
+      "url": "https://github.com/infinition/Axolotl",
+      "site": "https://infinition.github.io/Axolotl/",
+      "description": "Native macOS infinite moodboard, diagram canvas and PureRef-style visual space with hover GIF/video/Live Photo playback, live WebView embeds, stylus pressure ink and built-in MCP server.",
+      "stars": 1,
+      "forks_count": 0,
+      "watchers": 1,
+      "open_issues": 0,
+      "language": "Swift",
+      "topics": [
+        "appkit",
+        "infinite-canvas",
+        "macos",
+        "mcp",
+        "moodboard",
+        "pureref"
+      ],
+      "license": "MIT",
+      "is_fork": false,
+      "is_archived": false,
+      "is_template": false,
+      "default_branch": "main",
+      "created_at": "2026-12-13T22:51:44Z",
+      "pushed_at": "2026-12-14T16:35:57Z",
+      "image": "https://raw.githubusercontent.com/infinition/Axolotl/main/.github/axolotl.png",
+      "image_status": "readme",
+      "previous_name": null,
+      "first_seen": "2026-12-14T20:44:38.230Z",
+      "last_seen": "2026-12-14T20:44:38.230Z",
       "missing": false
     },
     {
@@ -2621,7 +2655,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-26T22:18:33.525Z",
-      "last_seen": "2026-12-13T19:00:16.859Z",
+      "last_seen": "2026-12-14T20:44:38.230Z",
       "missing": false
     },
     {
@@ -2655,7 +2689,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-12-08T15:26:33.895Z",
-      "last_seen": "2026-12-13T19:00:16.859Z",
+      "last_seen": "2026-12-14T20:44:38.230Z",
       "missing": false
     },
     {
@@ -2689,7 +2723,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-16T04:48:24.938Z",
-      "last_seen": "2026-12-13T19:00:16.859Z",
+      "last_seen": "2026-12-14T20:44:38.230Z",
       "missing": false
     },
     {
@@ -2723,7 +2757,41 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-05T12:13:48.673Z",
-      "last_seen": "2026-12-13T19:00:16.859Z",
+      "last_seen": "2026-12-14T20:44:38.230Z",
+      "missing": false
+    },
+    {
+      "id": 1496826028,
+      "name": "dopamine",
+      "full_name": "infinition/dopamine",
+      "url": "https://github.com/infinition/dopamine",
+      "site": "https://infinition.github.io/dopamine/",
+      "description": "Native macOS sticky notes and reminders hidden at the screen edge with progressive tab reveal, rich text formatting, spelling checks, Apple Notes sync and Apple Reminders priority sync.",
+      "stars": 1,
+      "forks_count": 0,
+      "watchers": 1,
+      "open_issues": 0,
+      "language": "Swift",
+      "topics": [
+        "apple-silicon",
+        "macos",
+        "menubar-app",
+        "notes",
+        "productivity",
+        "reminders"
+      ],
+      "license": "MIT",
+      "is_fork": false,
+      "is_archived": false,
+      "is_template": false,
+      "default_branch": "main",
+      "created_at": "2026-12-14T19:43:27Z",
+      "pushed_at": "2026-12-14T20:37:14Z",
+      "image": "https://raw.githubusercontent.com/infinition/dopamine/main/.github/dopamine.png",
+      "image_status": "readme",
+      "previous_name": null,
+      "first_seen": "2026-12-14T20:44:38.230Z",
+      "last_seen": "2026-12-14T20:44:38.230Z",
       "missing": false
     },
     {
@@ -2757,7 +2825,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-05T12:13:48.673Z",
-      "last_seen": "2026-12-13T19:00:16.859Z",
+      "last_seen": "2026-12-14T20:44:38.230Z",
       "missing": false
     },
     {
@@ -2791,7 +2859,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-05T12:13:48.673Z",
-      "last_seen": "2026-12-13T19:00:16.859Z",
+      "last_seen": "2026-12-14T20:44:38.230Z",
       "missing": false
     },
     {
@@ -2825,7 +2893,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-12T23:55:30.705Z",
-      "last_seen": "2026-12-13T19:00:16.859Z",
+      "last_seen": "2026-12-14T20:44:38.230Z",
       "missing": false
     },
     {
@@ -2859,7 +2927,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-05T12:13:48.673Z",
-      "last_seen": "2026-12-13T19:00:16.859Z",
+      "last_seen": "2026-12-14T20:44:38.230Z",
       "missing": false
     },
     {
@@ -2893,7 +2961,41 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-05T12:13:48.673Z",
-      "last_seen": "2026-12-13T19:00:16.859Z",
+      "last_seen": "2026-12-14T20:44:38.230Z",
+      "missing": false
+    },
+    {
+      "id": 1495538516,
+      "name": "folio",
+      "full_name": "infinition/folio",
+      "url": "https://github.com/infinition/folio",
+      "site": "https://infinition.github.io/folio/",
+      "description": "Lightweight native macOS menu bar library for GitHub Releases apps with one-click updates, SHA-256 verification and automatic quarantine cleanup.",
+      "stars": 1,
+      "forks_count": 0,
+      "watchers": 1,
+      "open_issues": 0,
+      "language": "Swift",
+      "topics": [
+        "appkit",
+        "apple-silicon",
+        "github-releases",
+        "macos",
+        "menubar",
+        "swift"
+      ],
+      "license": "MIT",
+      "is_fork": false,
+      "is_archived": false,
+      "is_template": false,
+      "default_branch": "main",
+      "created_at": "2026-12-13T22:00:14Z",
+      "pushed_at": "2026-12-13T22:06:37Z",
+      "image": "https://raw.githubusercontent.com/infinition/folio/main/.github/folio.png",
+      "image_status": "readme",
+      "previous_name": null,
+      "first_seen": "2026-12-14T20:44:38.230Z",
+      "last_seen": "2026-12-14T20:44:38.230Z",
       "missing": false
     },
     {
@@ -2927,7 +3029,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-05T12:13:48.673Z",
-      "last_seen": "2026-12-13T19:00:16.859Z",
+      "last_seen": "2026-12-14T20:44:38.230Z",
       "missing": false
     },
     {
@@ -2956,12 +3058,12 @@
       "is_template": false,
       "default_branch": "main",
       "created_at": "2026-12-12T10:41:36Z",
-      "pushed_at": "2026-12-12T11:08:04Z",
+      "pushed_at": "2026-12-13T22:29:13Z",
       "image": "https://raw.githubusercontent.com/infinition/headroom/main/.github/headroom.png",
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-12-12T19:33:26.207Z",
-      "last_seen": "2026-12-13T19:00:16.859Z",
+      "last_seen": "2026-12-14T20:44:38.230Z",
       "missing": false
     },
     {
@@ -2995,7 +3097,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-05T12:13:48.673Z",
-      "last_seen": "2026-12-13T19:00:16.859Z",
+      "last_seen": "2026-12-14T20:44:38.230Z",
       "missing": false
     },
     {
@@ -3029,7 +3131,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-05T12:13:48.673Z",
-      "last_seen": "2026-12-13T19:00:16.859Z",
+      "last_seen": "2026-12-14T20:44:38.230Z",
       "missing": false
     },
     {
@@ -3063,7 +3165,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-05T12:13:48.673Z",
-      "last_seen": "2026-12-13T19:00:16.859Z",
+      "last_seen": "2026-12-14T20:44:38.230Z",
       "missing": false
     },
     {
@@ -3097,7 +3199,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-05T12:13:48.673Z",
-      "last_seen": "2026-12-13T19:00:16.859Z",
+      "last_seen": "2026-12-14T20:44:38.230Z",
       "missing": false
     },
     {
@@ -3131,7 +3233,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-05T12:13:48.673Z",
-      "last_seen": "2026-12-13T19:00:16.859Z",
+      "last_seen": "2026-12-14T20:44:38.230Z",
       "missing": false
     },
     {
@@ -3160,12 +3262,12 @@
       "is_template": false,
       "default_branch": "main",
       "created_at": "2026-12-09T17:11:41Z",
-      "pushed_at": "2026-12-09T20:33:34Z",
+      "pushed_at": "2026-12-14T08:22:41Z",
       "image": "https://raw.githubusercontent.com/infinition/LiveFrame/main/.github/liveframe.png",
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-12-09T17:52:35.006Z",
-      "last_seen": "2026-12-13T19:00:16.859Z",
+      "last_seen": "2026-12-14T20:44:38.230Z",
       "missing": false
     },
     {
@@ -3199,7 +3301,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-05T12:13:48.673Z",
-      "last_seen": "2026-12-13T19:00:16.859Z",
+      "last_seen": "2026-12-14T20:44:38.230Z",
       "missing": false
     },
     {
@@ -3233,7 +3335,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-05T12:13:48.673Z",
-      "last_seen": "2026-12-13T19:00:16.859Z",
+      "last_seen": "2026-12-14T20:44:38.230Z",
       "missing": false
     },
     {
@@ -3267,7 +3369,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-05T12:13:48.673Z",
-      "last_seen": "2026-12-13T19:00:16.859Z",
+      "last_seen": "2026-12-14T20:44:38.230Z",
       "missing": false
     },
     {
@@ -3301,7 +3403,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-05T12:13:48.673Z",
-      "last_seen": "2026-12-13T19:00:16.859Z",
+      "last_seen": "2026-12-14T20:44:38.230Z",
       "missing": false
     },
     {
@@ -3310,7 +3412,7 @@
       "full_name": "infinition/nook",
       "url": "https://github.com/infinition/nook",
       "site": "https://infinition.github.io/nook/",
-      "description": "Lightweight macOS bottom-right corner drawer for GitHub activity across hundreds of repositories: issues, PRs, stars, followers/unfollowers, failing workflows, and iOS-style badges.",
+      "description": "Lightweight macOS corner drawer for GitHub activity across hundreds of repositories: issues, PRs, stars, followers/unfollowers, failing workflows, and iOS-style badges.",
       "stars": 1,
       "forks_count": 0,
       "watchers": 1,
@@ -3318,11 +3420,11 @@
       "language": "Swift",
       "topics": [
         "apple-silicon",
+        "corner-drawer",
         "developer-tools",
         "github",
         "hot-corners",
-        "macos",
-        "menubar"
+        "macos"
       ],
       "license": "MIT",
       "is_fork": false,
@@ -3330,12 +3432,12 @@
       "is_template": false,
       "default_branch": "main",
       "created_at": "2026-12-12T12:43:18Z",
-      "pushed_at": "2026-12-12T12:52:22Z",
+      "pushed_at": "2026-12-14T16:08:32Z",
       "image": "https://raw.githubusercontent.com/infinition/nook/main/.github/nook.png",
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-12-12T19:33:26.207Z",
-      "last_seen": "2026-12-13T19:00:16.859Z",
+      "last_seen": "2026-12-14T20:44:38.230Z",
       "missing": false
     },
     {
@@ -3369,7 +3471,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-05T12:13:48.673Z",
-      "last_seen": "2026-12-13T19:00:16.859Z",
+      "last_seen": "2026-12-14T20:44:38.230Z",
       "missing": false
     },
     {
@@ -3403,7 +3505,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-24T23:27:52.997Z",
-      "last_seen": "2026-12-13T19:00:16.859Z",
+      "last_seen": "2026-12-14T20:44:38.230Z",
       "missing": false
     },
     {
@@ -3437,7 +3539,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-12T23:55:30.705Z",
-      "last_seen": "2026-12-13T19:00:16.859Z",
+      "last_seen": "2026-12-14T20:44:38.230Z",
       "missing": false
     },
     {
@@ -3471,7 +3573,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-14T05:44:18.951Z",
-      "last_seen": "2026-12-13T19:00:16.859Z",
+      "last_seen": "2026-12-14T20:44:38.230Z",
       "missing": false
     },
     {
@@ -3505,7 +3607,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-05T12:13:48.673Z",
-      "last_seen": "2026-12-13T19:00:16.859Z",
+      "last_seen": "2026-12-14T20:44:38.230Z",
       "missing": false
     },
     {
@@ -3539,7 +3641,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-05T12:13:48.673Z",
-      "last_seen": "2026-12-13T19:00:16.859Z",
+      "last_seen": "2026-12-14T20:44:38.230Z",
       "missing": false
     },
     {
@@ -3573,7 +3675,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-05T12:13:48.673Z",
-      "last_seen": "2026-12-13T19:00:16.859Z",
+      "last_seen": "2026-12-14T20:44:38.230Z",
       "missing": false
     },
     {
@@ -3607,7 +3709,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-24T23:27:52.997Z",
-      "last_seen": "2026-12-13T19:00:16.859Z",
+      "last_seen": "2026-12-14T20:44:38.230Z",
       "missing": false
     },
     {
@@ -3641,7 +3743,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-12-12T19:33:26.207Z",
-      "last_seen": "2026-12-13T19:00:16.859Z",
+      "last_seen": "2026-12-14T20:44:38.230Z",
       "missing": false
     },
     {
@@ -3675,7 +3777,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-05T12:13:48.673Z",
-      "last_seen": "2026-12-13T19:00:16.859Z",
+      "last_seen": "2026-12-14T20:44:38.230Z",
       "missing": false
     },
     {
@@ -3709,7 +3811,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-05T12:13:48.673Z",
-      "last_seen": "2026-12-13T19:00:16.859Z",
+      "last_seen": "2026-12-14T20:44:38.230Z",
       "missing": false
     },
     {
@@ -3743,7 +3845,7 @@
       "image_status": "stale",
       "previous_name": null,
       "first_seen": "2026-08-05T12:13:48.673Z",
-      "last_seen": "2026-12-13T19:00:16.859Z",
+      "last_seen": "2026-12-14T20:44:38.230Z",
       "missing": false
     }
   ]
