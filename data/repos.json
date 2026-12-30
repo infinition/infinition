@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-29T12:25:18.328Z",
+  "generated_at": "2026-12-30T11:48:50.945Z",
   "user": "infinition",
   "count": 119,
-  "total_stars": 7647,
+  "total_stars": 7648,
   "total_forks": 507,
   "covers": 117,
   "repos": [
@@ -13,9 +13,9 @@
       "url": "https://github.com/infinition/Bjorn",
       "site": "https://infinition.github.io/Bjorn/",
       "description": "Bjorn is a powerful network scanning and offensive security tool for the Raspberry Pi with a 2.13-inch e-Paper HAT. It discovers network targets, identifies open ports, exposed services, and potential vulnerabilities. Bjorn can perform brute force attacks, file stealing, host zombification, and supports custom attack scripts.",
-      "stars": 6440,
+      "stars": 6439,
       "forks_count": 382,
-      "watchers": 6440,
+      "watchers": 6439,
       "open_issues": 65,
       "language": "Python",
       "topics": [
@@ -37,7 +37,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-05T12:13:48.673Z",
-      "last_seen": "2026-12-29T12:25:18.328Z",
+      "last_seen": "2026-12-30T11:48:50.945Z",
       "missing": false
     },
     {
@@ -50,7 +50,7 @@
       "stars": 409,
       "forks_count": 54,
       "watchers": 409,
-      "open_issues": 0,
+      "open_issues": 1,
       "language": "Rust",
       "topics": [
         "amoled",
@@ -71,7 +71,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-05T12:13:48.673Z",
-      "last_seen": "2026-12-29T12:25:18.328Z",
+      "last_seen": "2026-12-30T11:48:50.945Z",
       "missing": false
     },
     {
@@ -105,7 +105,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-05T12:13:48.673Z",
-      "last_seen": "2026-12-29T12:25:18.328Z",
+      "last_seen": "2026-12-30T11:48:50.945Z",
       "missing": false
     },
     {
@@ -139,7 +139,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-05T12:13:48.673Z",
-      "last_seen": "2026-12-29T12:25:18.328Z",
+      "last_seen": "2026-12-30T11:48:50.945Z",
       "missing": false
     },
     {
@@ -152,7 +152,7 @@
       "stars": 43,
       "forks_count": 10,
       "watchers": 43,
-      "open_issues": 2,
+      "open_issues": 5,
       "language": "Rust",
       "topics": [
         "arm",
@@ -173,7 +173,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-30T09:55:15.154Z",
-      "last_seen": "2026-12-29T12:25:18.328Z",
+      "last_seen": "2026-12-30T11:48:50.945Z",
       "missing": false
     },
     {
@@ -207,7 +207,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-05T12:13:48.673Z",
-      "last_seen": "2026-12-29T12:25:18.328Z",
+      "last_seen": "2026-12-30T11:48:50.945Z",
       "missing": false
     },
     {
@@ -241,7 +241,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-05T12:13:48.673Z",
-      "last_seen": "2026-12-29T12:25:18.328Z",
+      "last_seen": "2026-12-30T11:48:50.945Z",
       "missing": false
     },
     {
@@ -275,7 +275,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-05T12:13:48.673Z",
-      "last_seen": "2026-12-29T12:25:18.328Z",
+      "last_seen": "2026-12-30T11:48:50.945Z",
       "missing": false
     },
     {
@@ -309,7 +309,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-05T12:13:48.673Z",
-      "last_seen": "2026-12-29T12:25:18.328Z",
+      "last_seen": "2026-12-30T11:48:50.945Z",
       "missing": false
     },
     {
@@ -343,7 +343,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-05T12:13:48.673Z",
-      "last_seen": "2026-12-29T12:25:18.328Z",
+      "last_seen": "2026-12-30T11:48:50.945Z",
       "missing": false
     },
     {
@@ -377,7 +377,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-05T12:13:48.673Z",
-      "last_seen": "2026-12-29T12:25:18.328Z",
+      "last_seen": "2026-12-30T11:48:50.945Z",
       "missing": false
     },
     {
@@ -411,7 +411,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-07T05:49:39.709Z",
-      "last_seen": "2026-12-29T12:25:18.328Z",
+      "last_seen": "2026-12-30T11:48:50.945Z",
       "missing": false
     },
     {
@@ -445,7 +445,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-05T12:13:48.673Z",
-      "last_seen": "2026-12-29T12:25:18.328Z",
+      "last_seen": "2026-12-30T11:48:50.945Z",
       "missing": false
     },
     {
@@ -479,7 +479,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-05T12:13:48.673Z",
-      "last_seen": "2026-12-29T12:25:18.328Z",
+      "last_seen": "2026-12-30T11:48:50.945Z",
       "missing": false
     },
     {
@@ -513,7 +513,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-09-12T08:37:22.321Z",
-      "last_seen": "2026-12-29T12:25:18.328Z",
+      "last_seen": "2026-12-30T11:48:50.945Z",
       "missing": false
     },
     {
@@ -547,7 +547,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-05T12:13:48.673Z",
-      "last_seen": "2026-12-29T12:25:18.328Z",
+      "last_seen": "2026-12-30T11:48:50.945Z",
       "missing": false
     },
     {
@@ -581,7 +581,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-05T12:13:48.673Z",
-      "last_seen": "2026-12-29T12:25:18.328Z",
+      "last_seen": "2026-12-30T11:48:50.945Z",
       "missing": false
     },
     {
@@ -615,7 +615,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-05T12:13:48.673Z",
-      "last_seen": "2026-12-29T12:25:18.328Z",
+      "last_seen": "2026-12-30T11:48:50.945Z",
       "missing": false
     },
     {
@@ -649,7 +649,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-16T04:48:24.938Z",
-      "last_seen": "2026-12-29T12:25:18.328Z",
+      "last_seen": "2026-12-30T11:48:50.945Z",
       "missing": false
     },
     {
@@ -683,7 +683,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-05T12:13:48.673Z",
-      "last_seen": "2026-12-29T12:25:18.328Z",
+      "last_seen": "2026-12-30T11:48:50.945Z",
       "missing": false
     },
     {
@@ -717,7 +717,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-05T12:13:48.673Z",
-      "last_seen": "2026-12-29T12:25:18.328Z",
+      "last_seen": "2026-12-30T11:48:50.945Z",
       "missing": false
     },
     {
@@ -751,7 +751,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-05T12:13:48.673Z",
-      "last_seen": "2026-12-29T12:25:18.328Z",
+      "last_seen": "2026-12-30T11:48:50.945Z",
       "missing": false
     },
     {
@@ -785,7 +785,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-12T23:55:30.705Z",
-      "last_seen": "2026-12-29T12:25:18.328Z",
+      "last_seen": "2026-12-30T11:48:50.945Z",
       "missing": false
     },
     {
@@ -819,7 +819,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-05T12:13:48.673Z",
-      "last_seen": "2026-12-29T12:25:18.328Z",
+      "last_seen": "2026-12-30T11:48:50.945Z",
       "missing": false
     },
     {
@@ -853,7 +853,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-05T12:13:48.673Z",
-      "last_seen": "2026-12-29T12:25:18.328Z",
+      "last_seen": "2026-12-30T11:48:50.945Z",
       "missing": false
     },
     {
@@ -887,7 +887,41 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-05T12:13:48.673Z",
-      "last_seen": "2026-12-29T12:25:18.328Z",
+      "last_seen": "2026-12-30T11:48:50.945Z",
+      "missing": false
+    },
+    {
+      "id": 1498197307,
+      "name": "omni",
+      "full_name": "infinition/omni",
+      "url": "https://github.com/infinition/omni",
+      "site": "https://infinition.github.io/omni/",
+      "description": "Multi-firmware .bin launcher OS for Waveshare ESP32-S3-Touch-AMOLED-2.06 (Rust no_std, 6-slot 32 MB cache, Obsidian reader, zero-USB rollback) + macOS & Web Serial studios",
+      "stars": 6,
+      "forks_count": 0,
+      "watchers": 6,
+      "open_issues": 0,
+      "language": "Rust",
+      "topics": [
+        "amoled",
+        "esp32-s3",
+        "firmware-launcher",
+        "macos",
+        "obsidian",
+        "rust"
+      ],
+      "license": "MIT",
+      "is_fork": false,
+      "is_archived": false,
+      "is_template": false,
+      "default_branch": "main",
+      "created_at": "2026-12-15T18:27:36Z",
+      "pushed_at": "2026-12-16T10:38:29Z",
+      "image": "https://raw.githubusercontent.com/infinition/omni/main/.github/omni.png",
+      "image_status": "readme",
+      "previous_name": null,
+      "first_seen": "2026-12-16T00:18:02.398Z",
+      "last_seen": "2026-12-30T11:48:50.945Z",
       "missing": false
     },
     {
@@ -921,7 +955,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-05T12:13:48.673Z",
-      "last_seen": "2026-12-29T12:25:18.328Z",
+      "last_seen": "2026-12-30T11:48:50.945Z",
       "missing": false
     },
     {
@@ -955,7 +989,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-05T12:13:48.673Z",
-      "last_seen": "2026-12-29T12:25:18.328Z",
+      "last_seen": "2026-12-30T11:48:50.945Z",
       "missing": false
     },
     {
@@ -989,7 +1023,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-05T12:13:48.673Z",
-      "last_seen": "2026-12-29T12:25:18.328Z",
+      "last_seen": "2026-12-30T11:48:50.945Z",
       "missing": false
     },
     {
@@ -1023,7 +1057,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-05T12:13:48.673Z",
-      "last_seen": "2026-12-29T12:25:18.328Z",
+      "last_seen": "2026-12-30T11:48:50.945Z",
       "missing": false
     },
     {
@@ -1057,41 +1091,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-05T12:13:48.673Z",
-      "last_seen": "2026-12-29T12:25:18.328Z",
-      "missing": false
-    },
-    {
-      "id": 1498197307,
-      "name": "omni",
-      "full_name": "infinition/omni",
-      "url": "https://github.com/infinition/omni",
-      "site": "https://infinition.github.io/omni/",
-      "description": "Multi-firmware .bin launcher OS for Waveshare ESP32-S3-Touch-AMOLED-2.06 (Rust no_std, 6-slot 32 MB cache, Obsidian reader, zero-USB rollback) + macOS & Web Serial studios",
-      "stars": 5,
-      "forks_count": 0,
-      "watchers": 5,
-      "open_issues": 0,
-      "language": "Rust",
-      "topics": [
-        "amoled",
-        "esp32-s3",
-        "firmware-launcher",
-        "macos",
-        "obsidian",
-        "rust"
-      ],
-      "license": "MIT",
-      "is_fork": false,
-      "is_archived": false,
-      "is_template": false,
-      "default_branch": "main",
-      "created_at": "2026-12-15T18:27:36Z",
-      "pushed_at": "2026-12-16T10:38:29Z",
-      "image": "https://raw.githubusercontent.com/infinition/omni/main/.github/omni.png",
-      "image_status": "readme",
-      "previous_name": null,
-      "first_seen": "2026-12-16T00:18:02.398Z",
-      "last_seen": "2026-12-29T12:25:18.328Z",
+      "last_seen": "2026-12-30T11:48:50.945Z",
       "missing": false
     },
     {
@@ -1125,7 +1125,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-05T12:13:48.673Z",
-      "last_seen": "2026-12-29T12:25:18.328Z",
+      "last_seen": "2026-12-30T11:48:50.945Z",
       "missing": false
     },
     {
@@ -1159,7 +1159,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-05T12:13:48.673Z",
-      "last_seen": "2026-12-29T12:25:18.328Z",
+      "last_seen": "2026-12-30T11:48:50.945Z",
       "missing": false
     },
     {
@@ -1193,7 +1193,7 @@
       "image_status": "readme",
       "previous_name": "nopal",
       "first_seen": "2026-08-10T05:42:53.469Z",
-      "last_seen": "2026-12-29T12:25:18.328Z",
+      "last_seen": "2026-12-30T11:48:50.945Z",
       "missing": false
     },
     {
@@ -1227,7 +1227,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-05T12:13:48.673Z",
-      "last_seen": "2026-12-29T12:25:18.328Z",
+      "last_seen": "2026-12-30T11:48:50.945Z",
       "missing": false
     },
     {
@@ -1261,7 +1261,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-05T12:13:48.673Z",
-      "last_seen": "2026-12-29T12:25:18.328Z",
+      "last_seen": "2026-12-30T11:48:50.945Z",
       "missing": false
     },
     {
@@ -1295,7 +1295,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-24T23:27:52.997Z",
-      "last_seen": "2026-12-29T12:25:18.328Z",
+      "last_seen": "2026-12-30T11:48:50.945Z",
       "missing": false
     },
     {
@@ -1329,7 +1329,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-12-08T15:26:33.895Z",
-      "last_seen": "2026-12-29T12:25:18.328Z",
+      "last_seen": "2026-12-30T11:48:50.945Z",
       "missing": false
     },
     {
@@ -1363,7 +1363,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-09-05T08:20:38.878Z",
-      "last_seen": "2026-12-29T12:25:18.328Z",
+      "last_seen": "2026-12-30T11:48:50.945Z",
       "missing": false
     },
     {
@@ -1397,7 +1397,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-05T12:13:48.673Z",
-      "last_seen": "2026-12-29T12:25:18.328Z",
+      "last_seen": "2026-12-30T11:48:50.945Z",
       "missing": false
     },
     {
@@ -1431,7 +1431,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-05T12:13:48.673Z",
-      "last_seen": "2026-12-29T12:25:18.328Z",
+      "last_seen": "2026-12-30T11:48:50.945Z",
       "missing": false
     },
     {
@@ -1465,7 +1465,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-05T12:13:48.673Z",
-      "last_seen": "2026-12-29T12:25:18.328Z",
+      "last_seen": "2026-12-30T11:48:50.945Z",
       "missing": false
     },
     {
@@ -1499,7 +1499,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-05T12:13:48.673Z",
-      "last_seen": "2026-12-29T12:25:18.328Z",
+      "last_seen": "2026-12-30T11:48:50.945Z",
       "missing": false
     },
     {
@@ -1533,7 +1533,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-05T12:13:48.673Z",
-      "last_seen": "2026-12-29T12:25:18.328Z",
+      "last_seen": "2026-12-30T11:48:50.945Z",
       "missing": false
     },
     {
@@ -1567,7 +1567,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-05T12:13:48.673Z",
-      "last_seen": "2026-12-29T12:25:18.328Z",
+      "last_seen": "2026-12-30T11:48:50.945Z",
       "missing": false
     },
     {
@@ -1596,12 +1596,12 @@
       "is_template": false,
       "default_branch": "main",
       "created_at": "2021-05-02T01:11:32Z",
-      "pushed_at": "2026-12-28T14:28:15Z",
+      "pushed_at": "2026-12-29T13:37:42Z",
       "image": "https://www.buymeacoffee.com/assets/img/custom_images/orange_img.png",
       "image_status": "stale",
       "previous_name": null,
       "first_seen": "2026-08-05T12:13:48.673Z",
-      "last_seen": "2026-12-29T12:25:18.328Z",
+      "last_seen": "2026-12-30T11:48:50.945Z",
       "missing": false
     },
     {
@@ -1635,7 +1635,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-05T12:13:48.673Z",
-      "last_seen": "2026-12-29T12:25:18.328Z",
+      "last_seen": "2026-12-30T11:48:50.945Z",
       "missing": false
     },
     {
@@ -1669,7 +1669,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-05T12:13:48.673Z",
-      "last_seen": "2026-12-29T12:25:18.328Z",
+      "last_seen": "2026-12-30T11:48:50.945Z",
       "missing": false
     },
     {
@@ -1703,7 +1703,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-05T12:13:48.673Z",
-      "last_seen": "2026-12-29T12:25:18.328Z",
+      "last_seen": "2026-12-30T11:48:50.945Z",
       "missing": false
     },
     {
@@ -1737,7 +1737,41 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-05T12:13:48.673Z",
-      "last_seen": "2026-12-29T12:25:18.328Z",
+      "last_seen": "2026-12-30T11:48:50.945Z",
+      "missing": false
+    },
+    {
+      "id": 1478077674,
+      "name": "orbis",
+      "full_name": "infinition/orbis",
+      "url": "https://github.com/infinition/orbis",
+      "site": null,
+      "description": "Assistant vocal local pour macOS avec compagnon ESP32-S3 : mot d'éveil Orbis, SpeechAnalyzer, Gemma via MLX et synthèse Piper, Kokoro ou Apple.",
+      "stars": 3,
+      "forks_count": 0,
+      "watchers": 3,
+      "open_issues": 0,
+      "language": "Rust",
+      "topics": [
+        "apple-speech",
+        "esp32",
+        "esp32-s3",
+        "fastapi",
+        "french",
+        "gemma"
+      ],
+      "license": "MIT",
+      "is_fork": false,
+      "is_archived": false,
+      "is_template": false,
+      "default_branch": "main",
+      "created_at": "2026-11-30T15:51:50Z",
+      "pushed_at": "2026-12-15T23:26:30Z",
+      "image": "https://raw.githubusercontent.com/infinition/orbis/main/.github/orbis.png",
+      "image_status": "readme",
+      "previous_name": null,
+      "first_seen": "2026-12-01T22:32:57.811Z",
+      "last_seen": "2026-12-30T11:48:50.945Z",
       "missing": false
     },
     {
@@ -1771,7 +1805,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-12T23:55:30.705Z",
-      "last_seen": "2026-12-29T12:25:18.328Z",
+      "last_seen": "2026-12-30T11:48:50.945Z",
       "missing": false
     },
     {
@@ -1805,7 +1839,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-05T12:13:48.673Z",
-      "last_seen": "2026-12-29T12:25:18.328Z",
+      "last_seen": "2026-12-30T11:48:50.945Z",
       "missing": false
     },
     {
@@ -1839,7 +1873,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-05T12:13:48.673Z",
-      "last_seen": "2026-12-29T12:25:18.328Z",
+      "last_seen": "2026-12-30T11:48:50.945Z",
       "missing": false
     },
     {
@@ -1873,7 +1907,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-05T12:13:48.673Z",
-      "last_seen": "2026-12-29T12:25:18.328Z",
+      "last_seen": "2026-12-30T11:48:50.945Z",
       "missing": false
     },
     {
@@ -1907,7 +1941,7 @@
       "image_status": "readme",
       "previous_name": "Axolotl",
       "first_seen": "2026-12-14T20:44:38.230Z",
-      "last_seen": "2026-12-29T12:25:18.328Z",
+      "last_seen": "2026-12-30T11:48:50.945Z",
       "missing": false
     },
     {
@@ -1941,7 +1975,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-05T12:13:48.673Z",
-      "last_seen": "2026-12-29T12:25:18.328Z",
+      "last_seen": "2026-12-30T11:48:50.945Z",
       "missing": false
     },
     {
@@ -1975,7 +2009,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-05T12:13:48.673Z",
-      "last_seen": "2026-12-29T12:25:18.328Z",
+      "last_seen": "2026-12-30T11:48:50.945Z",
       "missing": false
     },
     {
@@ -2009,7 +2043,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-09T05:17:08.789Z",
-      "last_seen": "2026-12-29T12:25:18.328Z",
+      "last_seen": "2026-12-30T11:48:50.945Z",
       "missing": false
     },
     {
@@ -2043,7 +2077,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-05T12:13:48.673Z",
-      "last_seen": "2026-12-29T12:25:18.328Z",
+      "last_seen": "2026-12-30T11:48:50.945Z",
       "missing": false
     },
     {
@@ -2077,7 +2111,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-05T12:13:48.673Z",
-      "last_seen": "2026-12-29T12:25:18.328Z",
+      "last_seen": "2026-12-30T11:48:50.945Z",
       "missing": false
     },
     {
@@ -2111,7 +2145,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-05T12:13:48.673Z",
-      "last_seen": "2026-12-29T12:25:18.328Z",
+      "last_seen": "2026-12-30T11:48:50.945Z",
       "missing": false
     },
     {
@@ -2145,7 +2179,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-05T12:13:48.673Z",
-      "last_seen": "2026-12-29T12:25:18.328Z",
+      "last_seen": "2026-12-30T11:48:50.945Z",
       "missing": false
     },
     {
@@ -2179,7 +2213,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-05T12:13:48.673Z",
-      "last_seen": "2026-12-29T12:25:18.328Z",
+      "last_seen": "2026-12-30T11:48:50.945Z",
       "missing": false
     },
     {
@@ -2213,7 +2247,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-05T12:13:48.673Z",
-      "last_seen": "2026-12-29T12:25:18.328Z",
+      "last_seen": "2026-12-30T11:48:50.945Z",
       "missing": false
     },
     {
@@ -2247,7 +2281,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-05T12:13:48.673Z",
-      "last_seen": "2026-12-29T12:25:18.328Z",
+      "last_seen": "2026-12-30T11:48:50.945Z",
       "missing": false
     },
     {
@@ -2281,7 +2315,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-09-30T13:21:34.237Z",
-      "last_seen": "2026-12-29T12:25:18.328Z",
+      "last_seen": "2026-12-30T11:48:50.945Z",
       "missing": false
     },
     {
@@ -2315,7 +2349,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-05T12:13:48.673Z",
-      "last_seen": "2026-12-29T12:25:18.328Z",
+      "last_seen": "2026-12-30T11:48:50.945Z",
       "missing": false
     },
     {
@@ -2349,41 +2383,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-05T12:13:48.673Z",
-      "last_seen": "2026-12-29T12:25:18.328Z",
-      "missing": false
-    },
-    {
-      "id": 1478077674,
-      "name": "orbis",
-      "full_name": "infinition/orbis",
-      "url": "https://github.com/infinition/orbis",
-      "site": null,
-      "description": "Assistant vocal local pour macOS avec compagnon ESP32-S3 : mot d'éveil Orbis, SpeechAnalyzer, Gemma via MLX et synthèse Piper, Kokoro ou Apple.",
-      "stars": 2,
-      "forks_count": 0,
-      "watchers": 2,
-      "open_issues": 0,
-      "language": "Rust",
-      "topics": [
-        "apple-speech",
-        "esp32",
-        "esp32-s3",
-        "fastapi",
-        "french",
-        "gemma"
-      ],
-      "license": "MIT",
-      "is_fork": false,
-      "is_archived": false,
-      "is_template": false,
-      "default_branch": "main",
-      "created_at": "2026-11-30T15:51:50Z",
-      "pushed_at": "2026-12-15T23:26:30Z",
-      "image": "https://raw.githubusercontent.com/infinition/orbis/main/.github/orbis.png",
-      "image_status": "readme",
-      "previous_name": null,
-      "first_seen": "2026-12-01T22:32:57.811Z",
-      "last_seen": "2026-12-29T12:25:18.328Z",
+      "last_seen": "2026-12-30T11:48:50.945Z",
       "missing": false
     },
     {
@@ -2417,7 +2417,7 @@
       "image_status": "none",
       "previous_name": null,
       "first_seen": "2026-08-05T12:13:48.673Z",
-      "last_seen": "2026-12-29T12:25:18.328Z",
+      "last_seen": "2026-12-30T11:48:50.945Z",
       "missing": false
     },
     {
@@ -2451,7 +2451,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-12T05:44:54.828Z",
-      "last_seen": "2026-12-29T12:25:18.328Z",
+      "last_seen": "2026-12-30T11:48:50.945Z",
       "missing": false
     },
     {
@@ -2485,7 +2485,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-05T12:13:48.673Z",
-      "last_seen": "2026-12-29T12:25:18.328Z",
+      "last_seen": "2026-12-30T11:48:50.945Z",
       "missing": false
     },
     {
@@ -2519,7 +2519,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-05T12:13:48.673Z",
-      "last_seen": "2026-12-29T12:25:18.328Z",
+      "last_seen": "2026-12-30T11:48:50.945Z",
       "missing": false
     },
     {
@@ -2553,7 +2553,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-05T12:13:48.673Z",
-      "last_seen": "2026-12-29T12:25:18.328Z",
+      "last_seen": "2026-12-30T11:48:50.945Z",
       "missing": false
     },
     {
@@ -2587,7 +2587,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-05T12:13:48.673Z",
-      "last_seen": "2026-12-29T12:25:18.328Z",
+      "last_seen": "2026-12-30T11:48:50.945Z",
       "missing": false
     },
     {
@@ -2621,7 +2621,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-05T12:13:48.673Z",
-      "last_seen": "2026-12-29T12:25:18.328Z",
+      "last_seen": "2026-12-30T11:48:50.945Z",
       "missing": false
     },
     {
@@ -2655,7 +2655,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-05T12:13:48.673Z",
-      "last_seen": "2026-12-29T12:25:18.328Z",
+      "last_seen": "2026-12-30T11:48:50.945Z",
       "missing": false
     },
     {
@@ -2689,7 +2689,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-05T12:13:48.673Z",
-      "last_seen": "2026-12-29T12:25:18.328Z",
+      "last_seen": "2026-12-30T11:48:50.945Z",
       "missing": false
     },
     {
@@ -2723,7 +2723,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-12-18T10:29:34.833Z",
-      "last_seen": "2026-12-29T12:25:18.328Z",
+      "last_seen": "2026-12-30T11:48:50.945Z",
       "missing": false
     },
     {
@@ -2757,7 +2757,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-26T22:18:33.525Z",
-      "last_seen": "2026-12-29T12:25:18.328Z",
+      "last_seen": "2026-12-30T11:48:50.945Z",
       "missing": false
     },
     {
@@ -2791,7 +2791,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-12-08T15:26:33.895Z",
-      "last_seen": "2026-12-29T12:25:18.328Z",
+      "last_seen": "2026-12-30T11:48:50.945Z",
       "missing": false
     },
     {
@@ -2825,7 +2825,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-16T04:48:24.938Z",
-      "last_seen": "2026-12-29T12:25:18.328Z",
+      "last_seen": "2026-12-30T11:48:50.945Z",
       "missing": false
     },
     {
@@ -2859,7 +2859,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-05T12:13:48.673Z",
-      "last_seen": "2026-12-29T12:25:18.328Z",
+      "last_seen": "2026-12-30T11:48:50.945Z",
       "missing": false
     },
     {
@@ -2893,7 +2893,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-12-16T00:18:02.398Z",
-      "last_seen": "2026-12-29T12:25:18.328Z",
+      "last_seen": "2026-12-30T11:48:50.945Z",
       "missing": false
     },
     {
@@ -2902,7 +2902,7 @@
       "full_name": "infinition/DooD",
       "url": "https://github.com/infinition/DooD",
       "site": "https://infinition.github.io/DooD/",
-      "description": "Native macOS desktop habitat for animated Doods: persistent Doodarium terrarium, private Pods, unified vector Forge, screen-edge roster, menu bar popover and DoodMeet.",
+      "description": "Native macOS app for animated desktop companions with local or hosted models, shared memory, document search, tools and scheduled missions.",
       "stars": 1,
       "forks_count": 0,
       "watchers": 1,
@@ -2911,10 +2911,10 @@
       "topics": [
         "appkit",
         "apple-silicon",
+        "desktop-assistant",
         "desktop-pet",
         "doodarium",
-        "macos",
-        "menubar-app"
+        "local-llm"
       ],
       "license": "MIT",
       "is_fork": false,
@@ -2922,12 +2922,12 @@
       "is_template": false,
       "default_branch": "main",
       "created_at": "2026-12-27T11:05:44Z",
-      "pushed_at": "2026-12-28T21:01:04Z",
+      "pushed_at": "2026-12-30T08:41:33Z",
       "image": "https://raw.githubusercontent.com/infinition/DooD/main/.github/Doodarium.png",
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-12-27T11:06:50.856Z",
-      "last_seen": "2026-12-29T12:25:18.328Z",
+      "last_seen": "2026-12-30T11:48:50.945Z",
       "missing": false
     },
     {
@@ -2961,7 +2961,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-12-14T20:44:38.230Z",
-      "last_seen": "2026-12-29T12:25:18.328Z",
+      "last_seen": "2026-12-30T11:48:50.945Z",
       "missing": false
     },
     {
@@ -2995,7 +2995,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-05T12:13:48.673Z",
-      "last_seen": "2026-12-29T12:25:18.328Z",
+      "last_seen": "2026-12-30T11:48:50.945Z",
       "missing": false
     },
     {
@@ -3029,7 +3029,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-12T23:55:30.705Z",
-      "last_seen": "2026-12-29T12:25:18.328Z",
+      "last_seen": "2026-12-30T11:48:50.945Z",
       "missing": false
     },
     {
@@ -3063,7 +3063,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-05T12:13:48.673Z",
-      "last_seen": "2026-12-29T12:25:18.328Z",
+      "last_seen": "2026-12-30T11:48:50.945Z",
       "missing": false
     },
     {
@@ -3097,7 +3097,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-05T12:13:48.673Z",
-      "last_seen": "2026-12-29T12:25:18.328Z",
+      "last_seen": "2026-12-30T11:48:50.945Z",
       "missing": false
     },
     {
@@ -3131,7 +3131,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-12-14T20:44:38.230Z",
-      "last_seen": "2026-12-29T12:25:18.328Z",
+      "last_seen": "2026-12-30T11:48:50.945Z",
       "missing": false
     },
     {
@@ -3165,7 +3165,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-05T12:13:48.673Z",
-      "last_seen": "2026-12-29T12:25:18.328Z",
+      "last_seen": "2026-12-30T11:48:50.945Z",
       "missing": false
     },
     {
@@ -3199,7 +3199,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-12-12T19:33:26.207Z",
-      "last_seen": "2026-12-29T12:25:18.328Z",
+      "last_seen": "2026-12-30T11:48:50.945Z",
       "missing": false
     },
     {
@@ -3233,7 +3233,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-05T12:13:48.673Z",
-      "last_seen": "2026-12-29T12:25:18.328Z",
+      "last_seen": "2026-12-30T11:48:50.945Z",
       "missing": false
     },
     {
@@ -3267,7 +3267,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-05T12:13:48.673Z",
-      "last_seen": "2026-12-29T12:25:18.328Z",
+      "last_seen": "2026-12-30T11:48:50.945Z",
       "missing": false
     },
     {
@@ -3301,7 +3301,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-05T12:13:48.673Z",
-      "last_seen": "2026-12-29T12:25:18.328Z",
+      "last_seen": "2026-12-30T11:48:50.945Z",
       "missing": false
     },
     {
@@ -3335,7 +3335,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-05T12:13:48.673Z",
-      "last_seen": "2026-12-29T12:25:18.328Z",
+      "last_seen": "2026-12-30T11:48:50.945Z",
       "missing": false
     },
     {
@@ -3369,7 +3369,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-05T12:13:48.673Z",
-      "last_seen": "2026-12-29T12:25:18.328Z",
+      "last_seen": "2026-12-30T11:48:50.945Z",
       "missing": false
     },
     {
@@ -3403,7 +3403,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-12-09T17:52:35.006Z",
-      "last_seen": "2026-12-29T12:25:18.328Z",
+      "last_seen": "2026-12-30T11:48:50.945Z",
       "missing": false
     },
     {
@@ -3437,7 +3437,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-05T12:13:48.673Z",
-      "last_seen": "2026-12-29T12:25:18.328Z",
+      "last_seen": "2026-12-30T11:48:50.945Z",
       "missing": false
     },
     {
@@ -3471,7 +3471,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-05T12:13:48.673Z",
-      "last_seen": "2026-12-29T12:25:18.328Z",
+      "last_seen": "2026-12-30T11:48:50.945Z",
       "missing": false
     },
     {
@@ -3505,7 +3505,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-05T12:13:48.673Z",
-      "last_seen": "2026-12-29T12:25:18.328Z",
+      "last_seen": "2026-12-30T11:48:50.945Z",
       "missing": false
     },
     {
@@ -3539,7 +3539,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-05T12:13:48.673Z",
-      "last_seen": "2026-12-29T12:25:18.328Z",
+      "last_seen": "2026-12-30T11:48:50.945Z",
       "missing": false
     },
     {
@@ -3573,7 +3573,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-12-12T19:33:26.207Z",
-      "last_seen": "2026-12-29T12:25:18.328Z",
+      "last_seen": "2026-12-30T11:48:50.945Z",
       "missing": false
     },
     {
@@ -3607,7 +3607,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-05T12:13:48.673Z",
-      "last_seen": "2026-12-29T12:25:18.328Z",
+      "last_seen": "2026-12-30T11:48:50.945Z",
       "missing": false
     },
     {
@@ -3641,7 +3641,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-24T23:27:52.997Z",
-      "last_seen": "2026-12-29T12:25:18.328Z",
+      "last_seen": "2026-12-30T11:48:50.945Z",
       "missing": false
     },
     {
@@ -3675,7 +3675,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-12T23:55:30.705Z",
-      "last_seen": "2026-12-29T12:25:18.328Z",
+      "last_seen": "2026-12-30T11:48:50.945Z",
       "missing": false
     },
     {
@@ -3709,7 +3709,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-14T05:44:18.951Z",
-      "last_seen": "2026-12-29T12:25:18.328Z",
+      "last_seen": "2026-12-30T11:48:50.945Z",
       "missing": false
     },
     {
@@ -3743,7 +3743,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-05T12:13:48.673Z",
-      "last_seen": "2026-12-29T12:25:18.328Z",
+      "last_seen": "2026-12-30T11:48:50.945Z",
       "missing": false
     },
     {
@@ -3777,7 +3777,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-05T12:13:48.673Z",
-      "last_seen": "2026-12-29T12:25:18.328Z",
+      "last_seen": "2026-12-30T11:48:50.945Z",
       "missing": false
     },
     {
@@ -3790,7 +3790,7 @@
       "stars": 1,
       "forks_count": 0,
       "watchers": 1,
-      "open_issues": 2,
+      "open_issues": 4,
       "language": "HTML",
       "topics": [],
       "license": "NOASSERTION",
@@ -3799,12 +3799,12 @@
       "is_template": false,
       "default_branch": "main",
       "created_at": "2026-12-23T18:39:49Z",
-      "pushed_at": "2026-12-29T09:18:57Z",
+      "pushed_at": "2026-12-30T09:41:47Z",
       "image": null,
       "image_status": "none",
       "previous_name": null,
       "first_seen": "2026-12-24T11:25:18.551Z",
-      "last_seen": "2026-12-29T12:25:18.328Z",
+      "last_seen": "2026-12-30T11:48:50.945Z",
       "missing": false
     },
     {
@@ -3838,7 +3838,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-05T12:13:48.673Z",
-      "last_seen": "2026-12-29T12:25:18.328Z",
+      "last_seen": "2026-12-30T11:48:50.945Z",
       "missing": false
     },
     {
@@ -3872,7 +3872,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-24T23:27:52.997Z",
-      "last_seen": "2026-12-29T12:25:18.328Z",
+      "last_seen": "2026-12-30T11:48:50.945Z",
       "missing": false
     },
     {
@@ -3906,7 +3906,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-12-12T19:33:26.207Z",
-      "last_seen": "2026-12-29T12:25:18.328Z",
+      "last_seen": "2026-12-30T11:48:50.945Z",
       "missing": false
     },
     {
@@ -3940,7 +3940,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-05T12:13:48.673Z",
-      "last_seen": "2026-12-29T12:25:18.328Z",
+      "last_seen": "2026-12-30T11:48:50.945Z",
       "missing": false
     },
     {
@@ -3974,7 +3974,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-08-05T12:13:48.673Z",
-      "last_seen": "2026-12-29T12:25:18.328Z",
+      "last_seen": "2026-12-30T11:48:50.945Z",
       "missing": false
     },
     {
@@ -4001,7 +4001,7 @@
       "image_status": "readme",
       "previous_name": null,
       "first_seen": "2026-12-16T00:18:02.398Z",
-      "last_seen": "2026-12-29T12:25:18.328Z",
+      "last_seen": "2026-12-30T11:48:50.945Z",
       "missing": false
     },
     {
@@ -4035,7 +4035,7 @@
       "image_status": "stale",
       "previous_name": null,
       "first_seen": "2026-08-05T12:13:48.673Z",
-      "last_seen": "2026-12-29T12:25:18.328Z",
+      "last_seen": "2026-12-30T11:48:50.945Z",
       "missing": false
     }
   ]
